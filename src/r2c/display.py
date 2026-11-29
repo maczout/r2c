@@ -1,8 +1,20 @@
 """What the command line shows on stderr while it solves.
 
 On a terminal: one status line with a spinner, redrawn in place, and a permanent line per input
-as it finishes. Otherwise (a log file, a pipe): the permanent lines only. With --quiet: errors
-only. stdout is never touched, so --stdout can carry the record. Standard library only.
+as it finishes. Otherwise (a log file, a pipe, another program reading): a line for each step
+of the work as it happens, in the forms of r2c.progress, which are r2x's worker's with r2c's
+name, and then the permanent line:
+
+    r2c: solving: 12 stages              load stages kept so far (the count can fall back
+                                         while the solve closes in on an event)
+    r2c: more detail 1: 80 stages
+    r2c: solved: 60 stages, peak 56
+    r2c: stage 12 (13/60)                stage 12's charts made, the 13th of 60
+    [beam] solved: 60 stages, peak 56 -> stdout (9.1 s)
+
+With several inputs each progress line has its input's name in brackets after "r2c: ". With
+--quiet: errors only. stdout is never touched, so --stdout can carry the record. Standard
+library only.
 """
 
 from __future__ import annotations
@@ -28,6 +40,7 @@ class Job:
     reason: str = ""               # why it did not solve
     solved: Event | None = None    # the worker's "solved" event
     notes: list[str] = field(default_factory=list)
+    said: str = ""                 # the last progress line written for it
 
 
 class Display:
@@ -88,7 +101,21 @@ class Display:
                 job.notes.append(e.text)
                 if not self.quiet:
                     self._print(f"[{job.name}] note: {e.text}")
+            if e.kind != "note":
+                self._say(job, e)
             self._draw()
+
+    def _say(self, job: Job, e: Event):
+        """Away from a terminal, a line for each event, so that whatever runs r2c can show
+        where it is (r2 reads these; the forms are r2c.progress's)."""
+        if self.live or self.quiet:
+            return
+        line = e.line()
+        if len(self.jobs) > 1:
+            line = f"{PREFIX}[{job.name}] {line.removeprefix(PREFIX)}"
+        if line != job.said:
+            job.said = line
+            self._print(line)
 
     def finish(self, job: Job, status: int, reason: str = "", where: str = ""):
         """Report the input's outcome: where its record went, or why there is none."""
