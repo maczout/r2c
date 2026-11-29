@@ -12,7 +12,8 @@ def test_a_chart_is_read_as_heading_lines_and_row_forms():
     rec = record.decode(run.solve().record_bytes(stages.ALL))
     heading, kinds, forms = carries.chart(rec.stage(0, "shear_stress"))
     assert heading[3].startswith("Title") and "Shear Stress" in heading[3]
-    assert kinds == [(0, "0", True)]
+    # two lines at the initial load, as Response's export has (since 0.9.1)
+    assert kinds == [(0, "0", True), (1, "2", True)]
     assert forms == {("4 decimals", "3 decimals")}
 
 
@@ -26,6 +27,6 @@ def test_a_line_only_one_record_has_is_listed():
     ref.sections["stage/0/shear_stress"] = body.rstrip(b"\r\n") + b"\r\n" + b"\r\n".join(
         [b"New Line", b"Line type : 2", *rows, b""])
     d, _ = carries.compare(ref, sub)
-    assert any("line 2 (line type 2)" in x for x in d["lines"])
+    assert any("line 3 (line type 2)" in x for x in d["lines"])
     assert any("at stage 0" in x for x in d["first"])
     assert not d["heading"] and not d["numbers"] and not d["control"]
