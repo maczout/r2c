@@ -13,7 +13,9 @@ the owner tags 0.9.1 (`docs/summary.md`, "Needed from the owner").
 - **`r2c solve`** (`src/r2c/cli.py`): r2x's options, exit statuses and record format
   (r2x-raw 1, all views). Not there: `--report`, `define`, `setup`; `health` prints a
   version line. An input with tension stiffening turned off is refused, as r2x fails on it. Parity with
-  r2x is complete except accepted refusals: `docs/parity.md`.
+  r2x is complete except accepted refusals: `docs/parity.md` (against r2x as it was when
+  0.9.0 was tagged; r2x's branch `0.9.1` has since added `health --quick`, which r2c has
+  not, and `tools/parity.py` run against it says so: put to the owner, `docs/summary.md`).
 - **The kernel** (`src/r2c`, numpy only): the MCFT node with the crack check, Response's
   layering, the solves without shear, shear by the longitudinal stiffness method with
   Response's stiffness rules and its load stage control. Each rule and its source:
