@@ -1,6 +1,7 @@
 # r2c's output: what a reader may rely on
 
-**What r2 builds on, from r2c 0.9.0.** This page is r2c's contract with whatever reads
+**What r2 builds on, from r2c 0.9.0; this is the page of 0.9.1, the version r2 pins**
+("What changed in 0.9.1" below). This page is r2c's contract with whatever reads
 its records (r2 first). It says what is fixed, what is not, how a change to either shows
 in the version, and where r2c's record differs from r2x's. The framing is r2x's raw record format, version 1 (`docs/raw-format.md` in
 r2x 0.5.0); `src/r2c/record.py` reads and writes it and is r2x's module, standard library
@@ -10,7 +11,7 @@ only.
 
 One solve gives one record: `NAME.r2x.txt` in the output folder, or the same bytes on
 standard output with `--stdout`. Nothing else is written. Progress and messages go to
-standard error and are not part of the contract. Exit status: 0 solved, 1 failed, 2 usage
+standard error and are not part of the contract ("Not fixed" says what is there). Exit status: 0 solved, 1 failed, 2 usage
 error, 3 input out of scope. A solve that fails or is refused leaves no record (the file
 is written under a temporary name and renamed when complete).
 
@@ -28,7 +29,7 @@ Read a record as bytes.
 | `kernel` | yes | `r2c` |
 | `disclaimer` | yes | r2c's disclaimer, one line |
 | `input-name` | yes | the input's file name, or `File > New` with no input (the built-in Newbeam) |
-| `input-sha256` | with an input | SHA-256 of the input file's bytes |
+| `input-sha256` | with an input | SHA-256 of the input file's bytes. **Every record solved from a file has it** (`r2c solve FILE`, or `run.solve` given a path or the file's bytes). The one record without it is that of `r2c solve` with no input, the built-in Newbeam, whose `input-name` is `File > New` |
 | `units` | yes | `si`, `us` or `kgcm` |
 | `factors` | yes | material factors in effect: concrete, steel, prestress; two decimals |
 | `initial` | yes | initial load N, M, V in the units in effect; two decimals |
@@ -106,7 +107,17 @@ the three kinds of line in it. A reader that takes every section for a chart mus
   of a profile can differ in number.
 - **The wording** of `disclaimer`, of `carried-on` and of the reason after `ending`'s
   fixed lead. Do not parse them.
-- **Messages on standard error**, and anything under `tools/`.
+- **Messages on standard error**, and anything under `tools/`. What is there since
+  0.9.1, for a program that wants to show where r2c is: when standard error is not a
+  terminal, a line for each step as it happens, in the forms of r2x's worker with r2c's
+  name (`src/r2c/progress.py` writes and reads them): `r2c: solving`, then `r2c: solving:
+  12 stages` as load stages are kept (the count can fall back while the solve closes in
+  on an event, and with shear a stage can take many seconds), `r2c: more detail 1: 80
+  stages`, `r2c: solved: 60 stages, peak 56`, `r2c: stage 12 (13/60)` as each stage's
+  charts are made, and last the line `[NAME] solved: ... -> stdout (9.1 s)` or the
+  reason there is no record. r2x's worker has the long wait in its `stage` lines (it
+  reads each stage from Response's windows); r2c has it in `solving`, where the number
+  of stages to come is not known. With `--quiet`, errors only.
 
 ## Versioning
 
@@ -117,6 +128,10 @@ The record as this page describes it is what r2 builds on from 0.9.0 (owner,
   first such change makes 0.10.0. A new header key or a new kind of section is a minor
   version too, and readers ignore keys and sections they do not know. The release notes
   say which of the two a minor version is.
+  A record brought to what "Fixed" already says (0.9.1's second line of the Shear Stress
+  chart at stage 0: the page fixes a chart's lines as those of Response's export) is a
+  correction and a patch version, as a change of values is; so the developer reads the
+  rule, and the owner decides (`docs/summary.md`).
 - **1.0.0** is reached when r2 is implemented and the owner has signed off validation of
   the test set through it. It is not a statement about this page. At 1.0.0 the page as
   it then stands becomes the interface of r2c 1.x: from there a change to anything
@@ -126,27 +141,45 @@ The record as this page describes it is what r2 builds on from 0.9.0 (owner,
 
 ## What r2x's record carries that r2c's does not
 
-Found by `python tools/carries.py ARCHIVE VERIFY_OUT`, which sets r2x's whole capture of
+Checked by `python tools/carries.py ARCHIVE VERIFY_OUT`, which sets r2x's whole capture of
 each development case beside r2c's whole record, every stage and every chart
-(`docs/output-check.md`; no values are compared there). Every control chart and all 21
-detail charts are present at every stage, with Response's headings, units, lines and
-number formats, except:
+(`docs/output-check.md`; no values are compared there). Every header key of r2x's that is
+not about its own machinery, every control chart and all 21 detail charts are present at
+every stage, with Response's headings, units, lines and number formats, on all 182 cases.
+What is left:
 
-1. **The Shear Stress chart at stage 0 has one line in r2c's record and two in
-   Response's.** Response's second line (line type 2) is there at the initial load in
-   every case. It is zero throughout unless the initial load has a shear. r2c writes the
-   second line from stage 1 on where the increment has a shear, as Response does.
-2. **An initial shear with no shear in the increment**: Response keeps the second line
-   of the Shear Stress chart, with values, beyond stage 0; r2c's record never has it (one
-   development case, Newbeam under a constant shear of 50 kN with a rising moment).
-3. **An increment of 0,0,0** (two stages, both at the initial load): at stage 1
-   Response's Shear Strain and Transverse Strain charts are a single plain line; r2c's
-   have the envelope lines as well (one development case).
-4. **`--report`** (r2x's page of screenshots of Response's windows) and r2x's `define`
-   are not in r2c, by the owner's decision of 2026-11-24. They carry no data.
+- **`--report`** (r2x's page of screenshots of Response's windows) and r2x's `define`
+  are not in r2c, by the owner's decision of 2026-11-24. They carry no data.
 
-`input-sha256` shows as missing in `docs/output-check.md` on the cases solved from r2c's
-built-in Newbeam by `tools/verify.py`; `r2c solve FILE` always writes it.
+## What changed in 0.9.1
+
+For a reader of the record. Nothing under "Fixed" changed; three charts were brought to
+what it already says (Response's lines), and some values moved.
+
+1. **The Shear Stress chart at stage 0 has Response's second line** (line type 2, the
+   stress longitudinal equilibrium asks for), in every record: zero at every node unless
+   the initial load has a shear. 0.9.0 wrote one line there. Every record's
+   `stage/0/shear_stress` is longer for it and nothing else in a record moved for it.
+   (In US units Response's own line is not quite zero there: up to 0.0004 psi on four
+   development cases, where r2c's is 0.0000; `docs/deviations.md`.)
+2. **Under an initial shear, stage 0 carries the shear.** In 0.9.0 it was the state under
+   the initial axial load and moment alone: no shear stress, no shear strain. Its charts
+   now show the shear, on both lines of the Shear Stress chart. The later stages of such
+   a response move in the last digits (they start from another first stage), and their
+   Shear Strain envelopes take in stage 0's.
+3. **An increment of 0,0,0**: the second stage's Shear Strain and Transverse Strain charts
+   are the profile alone (one line, type 0), as Response's, and its Shear Stress chart
+   has the second line.
+4. **The order of the longitudinal layers in the input no longer shows in the record.**
+   They are read from the bottom up, the order that gives Response's mesh. On the
+   development set (*measured*, 182 cases, 0.9.0's records beside 0.9.1's): no record
+   without shear moved; of the 78 with shear 46 did, most in the last digits of a few
+   charts, four in how many stages they have (with shear a last digit can decide which
+   try of a stage is kept). No check of the measure changed side on any case.
+5. **`input-sha256`** is as it was: there in every record solved from a file. The table
+   above now says so, and when it is absent.
+6. **Progress on standard error** when it is not a terminal ("Not fixed"). 0.9.0 wrote
+   one line there, at the end.
 
 Neither program's record has what Response shows only as pictures: the cross section, the
 crack diagram, the internal forces and the N+M cell of each nine-chart view.

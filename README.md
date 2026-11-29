@@ -163,14 +163,10 @@ numbers.
 - **Where Response refuses a state whose web is crushing, r2c mostly does not see it**
   and goes on. The rule is read from the program and written, but it is switched off: as
   written it ends other cases too early. It is the first work planned on the
-  calculation, after the gaps in the record (below) are closed.
+  calculation.
 - **The owner's target for the peak, rising branch and stress-state profiles with shear
   is not met**: 79 % and 92 % of the two sets of unseen cases, taking r2c's whole
   response, against 93.4 %.
-- **The Shear Stress chart at the first stage (the initial load) has one line where
-  Response's has two**; the missing one is zero unless the initial load has a shear
-  (`docs/output.md` lists this and two smaller gaps in what the record carries). Closing
-  the three is the first work planned after this version.
 - **A circular column, or any section that stays uniform, under axial load alone:** after
   the peak r2c keeps a uniform response and Response does not. Deliberate.
 - **With shear r2c is slow**: minutes for a case, longer than r2x on most.

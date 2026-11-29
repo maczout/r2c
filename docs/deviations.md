@@ -22,14 +22,22 @@ measured on the development results (`docs/verification-results.md`) unless mark
   Response itself stops; the parity check leaves them out of what it
   compares (`tools/parity.py`). A reader of r2x's records that looks sections up by
   name is not affected; one that takes every section for a chart is.
-- **What r2x's record carries and r2c's does not** (`docs/output.md`,
-  `docs/output-check.md`; `python tools/carries.py`): at the initial load Response's
-  Shear Stress chart has a second line that r2c's has not (zero unless the initial load
-  has a shear); under an initial shear with no shear in the increment Response keeps
-  that line at later stages and r2c never writes it; and with no increment at all the
-  second stage's Shear Strain and Transverse Strain charts have envelope lines in r2c
-  and a single line in Response. Found at the handover by reading whole records, not
-  fixtures; left as they are (no change to results in that increment).
+- **A constant shear with an increment of 0,0,0**: r2c's two stages are the state under
+  the constant axial load and moment, without the shear. With a load that increases, the
+  first stage carries a constant shear since 0.9.1, as Response's does; with none, r2c
+  has no control variable to solve the shear on. No capture of Response has been made
+  for it.
+- **At the initial load, two charts of Response's show values r2c's do not**
+  (`python tools/firststage.py`, which sets stage 0 of the two programs' whole records
+  side by side; the fixtures seldom have that stage). Response's Long. Average Bond
+  chart has a bond stress on every bar layer at stage 0, with no load on the section;
+  r2c's is zero there. And the second line of Response's Shear Stress chart at stage 0
+  is a very small parabola, not zero: it shows in the last printed digit in US units
+  only; r2c's is zero. Neither was looked into: found while closing the gaps in the
+  record for 0.9.1, which changes no result it need not.
+- **The first stage under a constant shear** is found in r2c's own way (the state without
+  the shear, solved once more as a stage with shear). It gives Response's charts of that
+  stage on the one case captured; how Response finds it was not read.
 - **`define` and `--report` of r2x are not in r2c.** Both work through Response's own
   windows. The owner's decision (2026-11-24): not part of the command line that is
   compared.
