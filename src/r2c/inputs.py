@@ -174,6 +174,7 @@ def default_section() -> SectionInput:
                LongLayer("bot", 63.90, "Steel 1", 1500.0, 3, 25.2, bartitle="25M")]
     s.trans = [TransLayer("stirrup", "Trans", 100.0, 250.0, 554.3, 45.7, pattern=5, db=11.3,
                           bartitle="10M")]
+    s.longs.sort(key=_layer_order)     # as a file's are: the same record as Newbeam.r2t gives
     return s
 
 
