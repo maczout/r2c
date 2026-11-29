@@ -264,25 +264,35 @@ class Views:
         # or thermal strain [B 0046aaa0: the principal strains are stored with the offset]
         sh = getattr(d, "sh", None)
         sh = 0.0 if sh is None else sh
+        # a stage that was never taken in as one of its own has no envelope (the second
+        # stage of an increment of 0,0,0)
+        plain = getattr(st, "plain", False)
         made = {}
         for key in keys:
             if key == "longitudinal_strain":
                 r = [(0.0, ytop)] + rows((d.ex + sh) * 1e3) + [(0.0, ybot)]
                 made[key] = chart("Longitudinal Strain", f"|e_x Strain ({u.l_strain})", depth, [(0, r)], 4)
             elif key == "transverse_strain":
-                hi, lo = st.envelope["ey"]
+                lines = [(0, rows(d.ey * 1e3))]
+                if not plain:
+                    hi, lo = st.envelope["ey"]
+                    lines = [(4, rows(hi * 1e3)), (None, rows(lo * 1e3))] + lines
                 made[key] = chart("Transverse Strain", f"|e_t Strain ({u.l_strain})", depth,
-                                  [(4, rows(hi * 1e3)), (None, rows(lo * 1e3)),
-                                   (0, rows(d.ey * 1e3))], 3)
+                                  lines, 3)
             elif key == "shear_strain":
-                hi, lo = st.envelope["gxy"]
+                lines = [(0, rows(d.gxy * 1e3))]
+                if not plain:
+                    hi, lo = st.envelope["gxy"]
+                    lines = [(4, rows(hi * 1e3)), (4, rows(lo * 1e3))] + lines
                 made[key] = chart("Shear Strain", f"|g_x_y Strain ({u.l_strain})", depth,
-                                  [(4, rows(hi * 1e3)), (4, rows(lo * 1e3)),
-                                   (0, rows(d.gxy * 1e3))], 4)
+                                  lines, 4)
             elif key == "shear_stress":
+                # the second line is the stress longitudinal equilibrium asks for: at
+                # every stage of a response with shear, and at the stage under the
+                # initial loads of every response, where it is zero without a shear
                 lines = [(0, rows(o.v / cs))]
                 if d.vcalc is not None:
-                    lines.append((2, rows(d.vcalc / cs)))     # from longitudinal equilibrium
+                    lines.append((2, rows(d.vcalc / cs)))
                 made[key] = chart("Shear Stress", f"Shear Stress ({u.l_conc})", depth, lines, 4)
             elif key == "principal_compressive_stress":
                 made[key] = chart("Principal Compressive Stress", f"f_2 Stress ({u.l_conc})",
