@@ -3,6 +3,9 @@
 For the developer: what exists now and how to work on it. The owner reads
 `docs/summary.md`. This page describes the present; what happened is in `docs/log/` and git.
 
+**The work in hand is r2c 0.9.1, the version r2 pins: the owner's brief for it is
+`docs/briefs/0.9.1.md`** (stream K1). `docs/brief.md` stays the brief for r2c as a whole.
+
 ## What exists
 
 - **`r2c solve`** (`src/r2c/cli.py`): r2x's options, exit statuses and record format
