@@ -87,7 +87,9 @@ class TransLayer:
     space: float             # mm
     disttop: float           # mm above the bottom
     distbot: float           # mm above the bottom
-    pattern: int = 0         # 0 single leg, 1 open, 2 closed, 3 hoop, 4 T-headed, ...
+    pattern: int = 0         # as the files number them, from 1: 1 single leg, 2 open,
+                             # 3 closed, 4 hoop, 5 T-headed single leg, 6 interlocking
+                             # hoops, 7 horizontal tie (docs/scope.md 1.6); 0: not given
     db: float = 11.3
     dep: float = 0.0
     bartitle: str = ""
@@ -172,6 +174,7 @@ def default_section() -> SectionInput:
                LongLayer("bot", 63.90, "Steel 1", 1500.0, 3, 25.2, bartitle="25M")]
     s.trans = [TransLayer("stirrup", "Trans", 100.0, 250.0, 554.3, 45.7, pattern=5, db=11.3,
                           bartitle="10M")]
+    s.longs.sort(key=_layer_order)     # as a file's are: the same record as Newbeam.r2t gives
     return s
 
 
@@ -197,6 +200,17 @@ def _dedupe(text: str) -> str:
             return a.group(0)
         return _ATTR.sub(keep, m.group(0))
     return _TAG.sub(fix, text)
+
+
+def _layer_order(lay: LongLayer):
+    """Longitudinal layers from the bottom up, whatever their order in the file, so that
+    two files with the same layers give the same record [O: Response-2000 gives one
+    record for both, through r2x (r2's kernel notes, 2026-11-28); and it is from the
+    bottom up that the base layers of the mesh come out as Response's where two bar
+    layers are close (docs/kernel.md, "Reinforcement")]. Layers at one height are put in
+    an order of their own properties, not the file's."""
+    return (lay.z, lay.type, lay.area, lay.num, lay.db, lay.dep, lay.space, lay.pattern,
+            lay.name, lay.bartitle)
 
 
 def parse(data: bytes) -> SectionInput:
@@ -328,6 +342,7 @@ def parse(data: bytes) -> SectionInput:
                         pattern=int(_f(el, "pattern", 0)))
         s.material(lay.type)
         s.longs.append(lay)
+    s.longs.sort(key=_layer_order)
 
     for el in beam.findall("transreinfz"):
         title = el.get("bartitle", "")

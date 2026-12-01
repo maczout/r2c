@@ -414,6 +414,23 @@ as the binary has them.
 
 ## Reinforcement
 
+**The longitudinal layers are taken from the bottom up, whatever their order in the file**
+[O], since 0.9.1 (`inputs._layer_order`). Response gives one record for two files with the
+same layers in another order (measured through r2x on a section with two layers 1.65 mm
+apart, from r2; taken to mean it sorts the layers by depth when it opens a file, which was
+not read in the binary). In r2c the order showed in the record two ways: the sums over the
+layers depend on it in the last digits, and the base layers of the mesh ("Layers" below)
+are made by walking the bar layers in order, each putting its boundary into the layers as
+the ones before left them, so two layers closer than a bar diameter give another mesh in
+another order. **Bottom up is the order that gives Response's mesh** (*measured*, a script
+of this session on the 182 development cases, the node heights of r2c's first stage beside
+those of Response's stage 0 in the archive: the same on 172 cases in the files' order and
+bottom up, on 160 top down; the 12 lost top down are the I-girder with its strands
+1.65 mm under its bars and the Cm4 sample; the 10 that differ either way are 7 I-girder
+cases and three Newbeam cases with strains of their own). Layers at one height are ordered
+by their own properties (material, area, number, diameter, prestrain, spacing, pattern,
+names), so no order in the file is left in the record.
+
 * Bars: linear, a plateau to εsh, a parabola with its vertex at (εu, fu) [T]. The curve
   carries on down past εu; the bar ruptures at εsh + 1.5·(εu − εsh) [B]. With material factors
   in effect the stress is capped at fy [B `004aea40`: the test is at the routine's end, the
@@ -910,6 +927,21 @@ order. Measured on M/V = 1 m: Response's envelope at stage 11 is that of stage 3
 own profile (stages 4 to 10 were put in between); the reading fits every stage of the 20
 captures with shear in the archive within the printed precision.
 
+*The second line of the Shear Stress chart* (line type 2) is the shear stress longitudinal
+equilibrium asks for (`Detail.vcalc`). Response shows it at every stage of a response with
+shear, and at the first stage of every response, where it is zero at every node unless
+the constant loads have a shear [O: every capture of the archive; before 0.9.1 r2c's first
+stage had one line]. Without shear the stages after the first have the one line. r2c: the
+state under the constant loads is given a calculated stress of zero (`Flexure.initial`),
+or the one of its solve under a constant shear ("The state under the constant loads").
+
+*The second stage of an increment of 0,0,0* is the first stage again [O: `newbeam-zero`]:
+Response's Shear Strain and Transverse Strain charts there are the profile alone, without
+the two envelope lines, and its Shear Stress chart keeps the second line. Taken to mean
+that the stage is a copy that never went through the acceptance that makes an envelope
+(`0041b1d0` above); the routine was not read for it. r2c: the stage is marked `plain` and
+`export.Views.charts` leaves the envelope lines out.
+
 *Shear on Crack* [`00480590`]. The node's value with its sign (r2c drew its size). The
 limit is drawn once the larger of the largest positive and the largest negative value over
 the depth passes 0.001 MPa: on the side of the larger of the two, and on the other side as
@@ -1107,6 +1139,18 @@ either way, with the centroid at 0.15 of that difference in tension [O: r2c's ow
 increment 2. A moment above the cracking moment has no way from the unstrained section
 that brings the residual down across the fall of force at cracking: Newbeam under a
 constant 50 kNm was not solved; Response's first stage there is a cracked state].
+
+**Under a constant shear the first stage carries it** [O; r2c's own way of finding it],
+since 0.9.1 (`Shear.initial_shear`, on; off gives the first stage of 0.9.0, the state
+under the constant axial load and moment with no shear strain). The state found as above
+is solved once more as any stage with shear is (`Shear.solve`), at its own value of the
+control variable, so it has a shear strain, a profile and the shear stress longitudinal
+equilibrium asks for. Observed on the one capture with a constant shear (Newbeam under
+50 kN with a rising moment, `newbeam-v0-m`): Response's charts of stage 0 show the shear
+stress of 50 kN on both lines of the Shear Stress chart and its shear strain; r2c's stage 0
+had none. The binary's own route to its first stage under a shear was not read. Not done:
+a constant shear with an increment of 0,0,0, where r2c has no load to step and its two
+stages are still without the shear (`docs/deviations.md`).
 
 ## Load stages
 
@@ -2095,6 +2139,9 @@ Two comments in the source still point at the earlier record for these (`D39` in
 | The first envelope of the Transverse Strain chart | straight between the offsets at the two faces | two cases |
 | Interlocking hoops are stirrups | yes | one case (column, M/V = 1 m) |
 | Second starting plane and step cut-back for the initial state | above | r2c's own; three cases |
+| The first stage under a constant shear is solved as a stage with shear | above ("The state under the constant loads") | one case (Newbeam under 50 kN, moment rising): both lines of the Shear Stress chart at stage 0 to the printed digits |
+| The second line of the Shear Stress chart at the first stage; no envelopes at the second stage of an increment of 0,0,0 | above ("The shear charts") | every capture; one case |
+| Longitudinal layers sorted from the bottom up on reading | above ("Reinforcement") | one section, through r2x (r2's notes); the direction from the mesh of Response's stage 0 on the development set |
 
 ## Not implemented
 

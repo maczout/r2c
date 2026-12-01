@@ -60,11 +60,15 @@ def here() -> bool:
 
 
 def digest(data: bytes) -> str:
-    """The hash of a record without the line that names the input file and the line with
-    r2c's version: the same input is found under one name by tools/verify.py and under
-    another by the tests (the Quick Define sections are all called hand.r2t in r2x), and
-    neither the name nor the version number is a result (a release changes no hash)."""
-    for key in (b"\ninput-name:", b"\nr2c-version:"):
+    """The hash of a record without the two lines on the input file (its name and its
+    SHA-256) and the line with r2c's version: the same input is found under one name by
+    tools/verify.py and under another by the tests (the Quick Define sections are all
+    called hand.r2t in r2x); Newbeam is solved from Response's own file by tools/verify.py
+    and from r2c's built-in section, which has no file and so no hash, by the tests
+    (since 0.9.1); and none of the three lines is a result (a release changes no hash).
+    That a record solved from a file has the file's hash is held by tests/test_cli.py and
+    by tools/carries.py."""
+    for key in (b"\ninput-name:", b"\ninput-sha256:", b"\nr2c-version:"):
         head, sep, rest = data.partition(key)
         if sep:
             data = head + rest[rest.index(b"\n"):]

@@ -3,12 +3,21 @@
 For the developer: what exists now and how to work on it. The owner reads
 `docs/summary.md`. This page describes the present; what happened is in `docs/log/` and git.
 
+**The work in hand is r2c 0.9.1, the version r2 pins: the owner's brief for it is
+`docs/briefs/0.9.1.md`** (stream K1). `docs/brief.md` stays the brief for r2c as a whole.
+Its six items are done and its convergence test is met (`docs/log/2026-11-29-16.md`);
+the owner has answered its questions (2026-11-30: the version is 0.9.1, the initial-shear
+fix stays, no `health --quick`) and tags 0.9.1.
+
 ## What exists
 
 - **`r2c solve`** (`src/r2c/cli.py`): r2x's options, exit statuses and record format
   (r2x-raw 1, all views). Not there: `--report`, `define`, `setup`; `health` prints a
   version line. An input with tension stiffening turned off is refused, as r2x fails on it. Parity with
-  r2x is complete except accepted refusals: `docs/parity.md`.
+  r2x is complete except accepted refusals: `docs/parity.md` (against r2x as it was when
+  0.9.0 was tagged; r2x's branch `0.9.1` has since added `health --quick`, which r2c has
+  not, and `tools/parity.py` run against it says so; the owner's decision, 2026-11-30: no
+  `health --quick` in r2c).
 - **The kernel** (`src/r2c`, numpy only): the MCFT node with the crack check, Response's
   layering, the solves without shear, shear by the longitudinal stiffness method with
   Response's stiffness rules and its load stage control. Each rule and its source:
@@ -66,17 +75,22 @@ Response's peak. Not signed off: strength with shear past Response's last stage.
 off validation of the test set through it. Until then versions are 0.x: a change to
 anything `docs/output.md` fixes raises the minor version, as an addition does.
 
-**The first r2c work r2 needs (owner, 2026-11-27): the three gaps in what the record
-carries beside r2x's** (`docs/output.md`, "What r2x's record carries that r2c's does
-not", 1 to 3). They are in `export.py` and not in the kernel: a second line of the Shear
-Stress chart at stage 0 (zero unless the initial load has a shear); that line with its
-values beyond stage 0 under an initial shear with none in the increment; and the lines
-of the Shear Strain and Transverse Strain charts at the second stage of an increment of
-0,0,0. The first changes stage 0 of every record, so the records' hashes are rewritten
-in its own commit (`tools/same.py --write`), and the second's values are a result nobody
-has compared yet: hold them to Response's on the one development case that has it.
-`python tools/carries.py ARCHIVE VERIFY_OUT` shows when the gaps are closed
-(`docs/output-check.md`). This comes **before the crushing-web rule**.
+**0.9.1 (the owner's brief `docs/briefs/0.9.1.md`, 2026-11-29) closes what r2 found
+missing or wrong**, with no kernel tuning: the three gaps in what the record carries
+beside r2x's (`python tools/carries.py ARCHIVE VERIFY_OUT` gives 182 of 182 on every
+line, `docs/output-check.md`); the longitudinal layers read from the bottom up whatever
+their order in the file (`inputs._layer_order`; the base layers of the mesh walk them in
+order, and bottom up gives Response's mesh); progress lines on standard error away from a
+terminal (`src/r2c/display.py`); `input-sha256` in every record solved from a file, the
+development runs included (`tools/verify.py` solves the Newbeam cases from Response's own
+file); under a constant shear the first stage carries it (`Shear.initial_shear`). What
+changed for a reader of the record is in `docs/output.md`, "What changed in 0.9.1".
+Left as found and listed in `docs/deviations.md`: a prestressed T-beam in kg-cm units
+that r2c does not solve and Response does (r2's `quick-kgcm-tbeam`; deferred by the
+owner, not looked into); at the initial load Response's Long.
+Average Bond chart has values and r2c's none; a constant shear with an increment of
+0,0,0. `python tools/firststage.py ARCHIVE VERIFY_OUT` sets stage 0 of the two programs'
+whole records side by side, chart by chart.
 
 **After that (owner, 2026-11-27): the crushing-web refusal rule**, written and off
 (`Shear.code_by_layers`; "Which nodes are uniaxial" below is where to start). It is the
@@ -138,7 +152,8 @@ Response's solve gave up, on the records), `python tools/uncut.py REFS SUBS` (th
 totals with no case cut), `python tools/marks.py REFS SUBS` (whether r2c's record marks
 Response's last stage where it goes past it), `python tools/carries.py ARCHIVE
 VERIFY_OUT` (whether r2c's whole record carries what r2x's whole capture does, chart by
-chart and stage by stage), `python tools/same.py BEFORE AFTER --what` (where two runs'
+chart and stage by stage), `python tools/firststage.py ARCHIVE VERIFY_OUT` (the values
+of every chart at stage 0, the one stage that is the same state in both records), `python tools/same.py BEFORE AFTER --what` (where two runs'
 records differ, by header key and section). Rules written and off: `docs/kernel.md`,
 "Rules written and off: what was decided for each".
 
@@ -230,7 +245,9 @@ and the two folders of derived inputs in the development archive (`scope-inputs`
 `define-inputs`). The machine's actual paths are not recorded in the repository.
 
 - Tests: `pytest` (fast; the cases without shear), `pytest -m "slow and not parked"` (with
-  shear), `pytest -m parked`. Inputs come from `R2C_RESPONSE_DIR`, `R2C_DEFINE_DIR`,
+  shear), `pytest -m parked`. They test this tree's `src` (`pyproject.toml`), not an r2c
+  installed in the environment: r2 pins a copy there, and before 0.9.1 `pytest` found
+  that copy first. Inputs come from `R2C_RESPONSE_DIR`, `R2C_DEFINE_DIR`,
   `R2C_SCOPE_DIR`; cases whose input is missing are skipped.
 - Which development cases are outside a priority, and on what: `python tools/priority.py
   RESULTS [--priority N] [--views]`. The ones nearest the target: `python tools/margins.py

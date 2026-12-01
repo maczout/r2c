@@ -1124,6 +1124,12 @@ class Shear(Flexure):
                 return True
         return False
 
+    # The stage under the initial loads has their shear [O: under a constant shear of
+    # 50 kN Response's charts of stage 0 show the shear stress of that shear, both lines,
+    # with its shear strain; newbeam-v0-m]. Off: stage 0 is the state under the initial
+    # axial load and moment alone, without shear strain (as up to 0.9.0)
+    initial_shear = True
+
     def run(self, max_stages=400) -> list[Stage]:
         """The response, stage by stage, as Response-2000 finds it: its control variable and
         steps, its bracketing of events, its acceptance of a stage, what it does when a stage
@@ -1140,6 +1146,11 @@ class Shear(Flexure):
         self.step_share = 0.5 if self.half_steps else 1.0
         st0 = self.initial()
         st0.control, st0.cmode = self.control_of(st0), self.mode
+        if an.v0 != 0.0 and self.initial_shear:
+            # the state under the initial loads carries their shear: solved as any stage
+            # is, at the control value of the state without it
+            st0 = self.solve(st0.control, st0)
+            st0.control, st0.cmode = self.control_of(st0), self.mode
         st0.profile = an.profile()
         self.accept(st0)
         if an.own_start_profile:

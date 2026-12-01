@@ -71,6 +71,7 @@ def overall_status(statuses: list[int]) -> int:
 def solve_one(inp: Path | None, a, display, job) -> tuple[int, str, bytes | None]:
     """Solve one input: (exit status, reason if not solved, record bytes if solved)."""
     display.start(job)
+    display.event(job, Event("solving"))
 
     def on_event(kind, value):
         if kind == "solving":

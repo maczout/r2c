@@ -1,9 +1,9 @@
 {
  "run": {
-  "r2c_version": "0.9.0",
-  "commit": "7a42d96f83529fd8dee89b039bb4ad1bdbb78716",
+  "r2c_version": "0.9.1",
+  "commit": "85d2fd5f87f50a8f084ad9df9c245993776222d6",
   "dirty": false,
-  "started": "2026-11-27T21:23:55-07:00",
+  "started": "2026-11-29T09:55:57-07:00",
   "host": "Makertyre",
   "machine": "Linux x86_64, 32 cores",
   "python": "3.12.3",
@@ -1400,8 +1400,8 @@
      "ref_stage": 135
     }
    ],
-   "seconds": 68.1,
-   "run": "7a42d96f8352",
+   "seconds": 76.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.239,
@@ -3055,8 +3055,8 @@
      "ref_stage": 12
     }
    ],
-   "seconds": 4.8,
-   "run": "7a42d96f8352",
+   "seconds": 6.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.233,
@@ -4630,8 +4630,8 @@
      "ref_stage": 10
     }
    ],
-   "seconds": 9.6,
-   "run": "7a42d96f8352",
+   "seconds": 9.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.239,
@@ -6233,8 +6233,8 @@
      "ref_stage": 6
     }
    ],
-   "seconds": 4.6,
-   "run": "7a42d96f8352",
+   "seconds": 4.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.241,
@@ -7722,8 +7722,8 @@
      "ref_stage": 52
     }
    ],
-   "seconds": 1.4,
-   "run": "7a42d96f8352",
+   "seconds": 2.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -9139,10 +9139,10 @@
      "ref_stage": 42
     }
    ],
-   "seconds": 104.1,
+   "seconds": 119.6,
    "carried_from": 39,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -10502,10 +10502,10 @@
      "ref_stage": 40
     }
    ],
-   "seconds": 221.8,
+   "seconds": 246.8,
    "carried_from": 41,
    "carried_stage": 40,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -11911,7 +11911,7 @@
     }
    ],
    "seconds": 1.8,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -13395,8 +13395,8 @@
      "ref_stage": 48
     }
    ],
-   "seconds": 1.4,
-   "run": "7a42d96f8352",
+   "seconds": 1.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -14796,10 +14796,10 @@
      "ref_stage": 55
     }
    ],
-   "seconds": 182.9,
+   "seconds": 196.2,
    "carried_from": 48,
    "carried_stage": 47,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -16258,8 +16258,8 @@
      "ref_stage": 45
     }
    ],
-   "seconds": 1.9,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -17723,7 +17723,7 @@
     }
    ],
    "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -19095,8 +19095,8 @@
      "ref_stage": 41
     }
    ],
-   "seconds": 0.2,
-   "run": "7a42d96f8352",
+   "seconds": 0.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -20491,8 +20491,8 @@
      "ref_stage": 9
     }
    ],
-   "seconds": 2.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -21990,8 +21990,8 @@
      "ref_stage": 7
     }
    ],
-   "seconds": 1.8,
-   "run": "7a42d96f8352",
+   "seconds": 2.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -23470,8 +23470,8 @@
      "ref_stage": 12
     }
    ],
-   "seconds": 1.9,
-   "run": "7a42d96f8352",
+   "seconds": 2.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -24975,8 +24975,8 @@
      "ref_stage": 65
     }
    ],
-   "seconds": 2.4,
-   "run": "7a42d96f8352",
+   "seconds": 2.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -26488,8 +26488,8 @@
      "ref_stage": 44
     }
    ],
-   "seconds": 2.3,
-   "run": "7a42d96f8352",
+   "seconds": 2.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.008,
@@ -27949,8 +27949,8 @@
      "ref_stage": 50
     }
    ],
-   "seconds": 1.7,
-   "run": "7a42d96f8352",
+   "seconds": 2.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -29702,10 +29702,10 @@
      "ref_stage": 48
     }
    ],
-   "seconds": 81.7,
+   "seconds": 81.1,
    "carried_from": 55,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -31177,8 +31177,8 @@
      "ref_stage": 9
     }
    ],
-   "seconds": 1.4,
-   "run": "7a42d96f8352",
+   "seconds": 1.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.017,
@@ -32927,8 +32927,8 @@
      "ref_stage": 68
     }
    ],
-   "seconds": 2.4,
-   "run": "7a42d96f8352",
+   "seconds": 1.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -34456,8 +34456,8 @@
      "ref_stage": 37
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 1.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.008,
@@ -35105,7 +35105,7 @@
        "max_diff_pct": 100.0,
        "lines": [
         3,
-        1
+        3
        ]
       },
       {
@@ -35349,7 +35349,7 @@
      "max_diff_pct": 100.0,
      "lines": [
       3,
-      1
+      3
      ],
      "ref_stage": 38
     },
@@ -35570,9 +35570,9 @@
      "ref_stage": 38
     }
    ],
-   "seconds": 37.4,
+   "seconds": 38.9,
    "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -37017,8 +37017,8 @@
      "ref_stage": 12
     }
    ],
-   "seconds": 1.7,
-   "run": "7a42d96f8352",
+   "seconds": 2.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.432,
@@ -38450,10 +38450,10 @@
      "ref_stage": 39
     }
    ],
-   "seconds": 84.8,
+   "seconds": 81.6,
    "carried_from": 38,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.432,
@@ -39806,10 +39806,10 @@
      "ref_stage": 48
     }
    ],
-   "seconds": 126.5,
+   "seconds": 127.7,
    "carried_from": 48,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.432,
@@ -41253,8 +41253,8 @@
      "ref_stage": 30
     }
    ],
-   "seconds": 2.6,
-   "run": "7a42d96f8352",
+   "seconds": 3.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.769,
@@ -43014,10 +43014,10 @@
      "ref_stage": 42
     }
    ],
-   "seconds": 125.1,
+   "seconds": 125.2,
    "carried_from": 42,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.769,
@@ -44076,10 +44076,10 @@
      "ref_stage": 50
     }
    ],
-   "seconds": 95.3,
+   "seconds": 94.4,
    "carried_from": 52,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.769,
@@ -45539,8 +45539,8 @@
      "ref_stage": 63
     }
    ],
-   "seconds": 1.8,
-   "run": "7a42d96f8352",
+   "seconds": 2.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -47011,7 +47011,7 @@
    "seconds": 56.6,
    "carried_from": 46,
    "carried_stage": 45,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -48403,10 +48403,10 @@
      "ref_stage": 48
     }
    ],
-   "seconds": 100.8,
+   "seconds": 104.5,
    "carried_from": 48,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -49548,9 +49548,9 @@
      }
     ]
    },
-   "seconds": 39.3,
+   "seconds": 42.3,
    "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -49862,11 +49862,11 @@
     ],
     [
      30.456,
-     1936.525
+     1936.526
     ],
     [
      31.217,
-     1937.984
+     1937.985
     ],
     [
      31.998,
@@ -50768,10 +50768,10 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 27.2,
+   "seconds": 33.1,
    "carried_from": 27,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -52132,7 +52132,7 @@
     }
    ],
    "seconds": 1.6,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.556,
@@ -53307,10 +53307,10 @@
      "ref_stage": 6
     }
    ],
-   "seconds": 109.9,
+   "seconds": 118.8,
    "carried_from": 32,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.665,
@@ -54689,8 +54689,8 @@
      "ref_stage": 50
     }
    ],
-   "seconds": 3.3,
-   "run": "7a42d96f8352",
+   "seconds": 4.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -7.284,
@@ -56144,9 +56144,9 @@
      "ref_stage": 146
     }
    ],
-   "seconds": 46.1,
+   "seconds": 54.6,
    "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -57979,8 +57979,8 @@
      "ref_stage": 61
     }
    ],
-   "seconds": 3.5,
-   "run": "7a42d96f8352",
+   "seconds": 4.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -59156,8 +59156,8 @@
      "ref_stage": 64
     }
    ],
-   "seconds": 3.8,
-   "run": "7a42d96f8352",
+   "seconds": 3.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -60362,8 +60362,8 @@
      "ref_stage": 7
     }
    ],
-   "seconds": 5.4,
-   "run": "7a42d96f8352",
+   "seconds": 5.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -61918,8 +61918,8 @@
      }
     ]
    },
-   "seconds": 32.3,
-   "run": "7a42d96f8352",
+   "seconds": 35.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -63417,10 +63417,10 @@
      "ref_stage": 37
     }
    ],
-   "seconds": 116.4,
+   "seconds": 119.1,
    "carried_from": 41,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -64818,8 +64818,8 @@
      "ref_stage": 59
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -66295,8 +66295,8 @@
      "ref_stage": 51
     }
    ],
-   "seconds": 0.8,
-   "run": "7a42d96f8352",
+   "seconds": 1.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.653,
@@ -67756,8 +67756,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.4,
-   "run": "7a42d96f8352",
+   "seconds": 1.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.495,
@@ -69203,8 +69203,8 @@
      "ref_stage": 47
     }
    ],
-   "seconds": 2.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.429,
@@ -70615,8 +70615,8 @@
      "ref_stage": 48
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -72055,8 +72055,8 @@
      "ref_stage": 54
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.027,
@@ -73821,8 +73821,8 @@
      "ref_stage": 9
     }
    ],
-   "seconds": 2.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -75315,8 +75315,8 @@
      "ref_stage": 25
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -76736,10 +76736,10 @@
      "ref_stage": 36
     }
    ],
-   "seconds": 57.5,
+   "seconds": 65.2,
    "carried_from": 39,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -78126,8 +78126,8 @@
      "ref_stage": 56
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -79586,8 +79586,8 @@
      "ref_stage": 56
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -81067,8 +81067,8 @@
      "ref_stage": 56
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -82545,8 +82545,8 @@
      "ref_stage": 62
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -84076,10 +84076,10 @@
      }
     ]
    },
-   "seconds": 118.1,
+   "seconds": 123.3,
    "carried_from": 74,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -85618,8 +85618,8 @@
      "ref_stage": 52
     }
    ],
-   "seconds": 0.8,
-   "run": "7a42d96f8352",
+   "seconds": 0.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.031,
@@ -87386,7 +87386,7 @@
     }
    ],
    "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -88803,8 +88803,8 @@
      "ref_stage": 54
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -90276,8 +90276,8 @@
      "ref_stage": 15
     }
    ],
-   "seconds": 0.9,
-   "run": "7a42d96f8352",
+   "seconds": 1.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -91692,10 +91692,10 @@
      "ref_stage": 41
     }
    ],
-   "seconds": 51.8,
+   "seconds": 58.4,
    "carried_from": 48,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -93140,7 +93140,7 @@
     }
    ],
    "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -94283,10 +94283,10 @@
      {
       "chart": "shear_gxy",
       "ref_peak_load": 122.088,
-      "sub_peak_load": 124.275,
+      "sub_peak_load": 124.276,
       "ref_peak_x": 18.841,
       "sub_peak_x": 23.847,
-      "peak_diff_pct": 1.7913308433261352,
+      "peak_diff_pct": 1.7921499246445207,
       "curve_max_diff_pct": 0.07812493418803504,
       "curve_mean_diff_pct": 0.009840526017999063,
       "shape_ref": [
@@ -94330,10 +94330,10 @@
      }
     ]
    },
-   "seconds": 88.7,
+   "seconds": 100.1,
    "carried_from": 68,
    "carried_stage": 67,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -94605,11 +94605,11 @@
     ],
     [
      52.428,
-     310.407
+     310.408
     ],
     [
      52.438,
-     310.343
+     310.342
     ],
     [
      52.438,
@@ -95814,10 +95814,10 @@
      "ref_stage": 35
     }
    ],
-   "seconds": 57.0,
+   "seconds": 64.7,
    "carried_from": 42,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -97234,8 +97234,8 @@
      "ref_stage": 11
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -98724,8 +98724,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -100230,10 +100230,10 @@
      }
     ]
    },
-   "seconds": 100.3,
+   "seconds": 123.3,
    "carried_from": 47,
    "carried_stage": 46,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -101818,8 +101818,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -103319,8 +103319,8 @@
      "ref_stage": 11
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -103572,7 +103572,7 @@
     "peak-stage": "29"
    },
    "sub": {
-    "stage-count": "85",
+    "stage-count": "82",
     "peak-stage": "69"
    },
    "missing_control": [],
@@ -103628,7 +103628,7 @@
    ],
    "upto": {
     "sub_position": 32.99828191317921,
-    "sub_stages": 85
+    "sub_stages": 82
    },
    "views_stages": [
     {
@@ -104782,7 +104782,7 @@
       "shape_same": true,
       "floor_pct": 0.07708730634403185,
       "rising_pct": 0.19553816542627836,
-      "post_peak_pct": 1420.9625662731669
+      "post_peak_pct": 1408.6019867609798
      },
      {
       "chart": "moment_phi",
@@ -104806,14 +104806,14 @@
       "shape_same": true,
       "floor_pct": 0.03910092971841243,
       "rising_pct": 0.0,
-      "post_peak_pct": 1223.5582163089978
+      "post_peak_pct": 1219.2809028074762
      }
     ]
    },
-   "seconds": 185.9,
+   "seconds": 183.0,
    "carried_from": 34,
    "carried_stage": 33,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -105132,28 +105132,16 @@
      329.938
     ],
     [
-     67.205,
-     329.982
+     67.187,
+     329.936
     ],
     [
-     67.188,
-     329.8
+     67.341,
+     329.947
     ],
     [
-     67.494,
-     330.029
-    ],
-    [
-     67.482,
-     329.829
-    ],
-    [
-     67.694,
-     330.004
-    ],
-    [
-     67.682,
-     329.529
+     67.475,
+     330.214
     ]
    ]
   },
@@ -106704,8 +106692,8 @@
      "ref_stage": 9
     }
    ],
-   "seconds": 2.0,
-   "run": "7a42d96f8352",
+   "seconds": 2.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -108204,8 +108192,8 @@
      "ref_stage": 12
     }
    ],
-   "seconds": 1.4,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -109712,10 +109700,10 @@
      }
     ]
    },
-   "seconds": 170.1,
+   "seconds": 194.3,
    "carried_from": 68,
    "carried_stage": 67,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -111198,10 +111186,10 @@
      "ref_stage": 31
     }
    ],
-   "seconds": 108.0,
+   "seconds": 95.8,
    "carried_from": 37,
    "carried_stage": 36,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -112605,8 +112593,8 @@
      "ref_stage": 48
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -114054,8 +114042,8 @@
      "ref_stage": 60
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -115551,8 +115539,8 @@
      "ref_stage": 16
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -117358,8 +117346,8 @@
      "ref_stage": 13
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -118872,7 +118860,7 @@
     }
    ],
    "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -120405,10 +120393,10 @@
      }
     ]
    },
-   "seconds": 29.7,
+   "seconds": 34.1,
    "carried_from": 52,
    "carried_stage": 51,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -121824,10 +121812,10 @@
      "ref_stage": 39
     }
    ],
-   "seconds": 69.8,
+   "seconds": 64.5,
    "carried_from": 44,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -123249,8 +123237,8 @@
      "ref_stage": 53
     }
    ],
-   "seconds": 0.9,
-   "run": "7a42d96f8352",
+   "seconds": 1.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -124695,8 +124683,8 @@
      "ref_stage": 65
     }
    ],
-   "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -124976,18 +124964,18 @@
     "peak-stage": "134"
    },
    "sub": {
-    "stage-count": "144",
-    "peak-stage": "143"
+    "stage-count": "142",
+    "peak-stage": "140"
    },
    "missing_control": [],
    "control": [
     {
      "chart": "shear_gxy",
      "ref_peak_load": 92.43,
-     "sub_peak_load": 94.109,
+     "sub_peak_load": 93.686,
      "ref_peak_x": 19.073,
-     "sub_peak_x": 27.299,
-     "peak_diff_pct": 1.8165097911933221,
+     "sub_peak_x": 25.542,
+     "peak_diff_pct": 1.3588661689927515,
      "curve_max_diff_pct": 0.23257718362074417,
      "curve_mean_diff_pct": 0.018188266247082894,
      "shape_ref": [
@@ -125000,20 +124988,20 @@
       "cracking",
       "fall",
       "peak",
-      "ends at peak"
+      "ends falling"
      ],
-     "shape_same": true,
+     "shape_same": false,
      "floor_pct": 0.010706950958218697,
      "rising_pct": 0.23257718362074417,
-     "post_peak_pct": 43.16726752356307
+     "post_peak_pct": 100.81725029399553
     },
     {
      "chart": "moment_phi",
      "ref_peak_load": -184.724,
-     "sub_peak_load": -188.224,
+     "sub_peak_load": -187.373,
      "ref_peak_x": -52.415,
-     "sub_peak_x": -68.127,
-     "peak_diff_pct": 1.8947186072194193,
+     "sub_peak_x": -64.618,
+     "peak_diff_pct": 1.4340313115783554,
      "curve_max_diff_pct": 0.10118285957296169,
      "curve_mean_diff_pct": 0.007641538953363688,
      "shape_ref": [
@@ -125026,12 +125014,12 @@
       "fall",
       "cracking",
       "peak",
-      "ends at peak"
+      "ends falling"
      ],
-     "shape_same": true,
+     "shape_same": false,
      "floor_pct": 0.003966334601695977,
      "rising_pct": 0.1013191901638939,
-     "post_peak_pct": 30.035972420242018
+     "post_peak_pct": 37.078318124127485
     }
    ],
    "views_stages": [
@@ -126159,9 +126147,10 @@
      "ref_stage": 134
     }
    ],
-   "seconds": 66.2,
-   "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "seconds": 87.2,
+   "carried_from": 140,
+   "carried_stage": 139,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -126701,43 +126690,35 @@
     ],
     [
      -56.451,
-     -185.54
+     -185.539
     ],
     [
      -57.863,
-     -185.505
+     -185.506
     ],
     [
      -59.309,
-     -186.034
+     -186.117
     ],
     [
      -60.792,
-     -186.482
-    ],
-    [
-     -61.533,
-     -186.638
+     -186.374
     ],
     [
      -62.312,
-     -186.521
+     -186.927
     ],
     [
      -63.87,
-     -187.329
+     -187.194
     ],
     [
-     -64.649,
-     -187.489
+     -64.618,
+     -187.373
     ],
     [
-     -65.046,
-     -187.556
-    ],
-    [
-     -68.127,
-     -188.224
+     -71.837,
+     -182.258
     ]
    ]
   },
@@ -127971,8 +127952,8 @@
      "ref_stage": 53
     }
    ],
-   "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "seconds": 1.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -129115,8 +129096,8 @@
      "ref_stage": 63
     }
    ],
-   "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "seconds": 1.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -130621,8 +130602,8 @@
      "ref_stage": 56
     }
    ],
-   "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "seconds": 1.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -132063,10 +132044,10 @@
      "ref_stage": 37
     }
    ],
-   "seconds": 73.8,
+   "seconds": 86.9,
    "carried_from": 40,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -133786,8 +133767,8 @@
      "ref_stage": 11
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -135590,8 +135571,8 @@
      "ref_stage": 15
     }
    ],
-   "seconds": 2.5,
-   "run": "7a42d96f8352",
+   "seconds": 2.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -137432,8 +137413,8 @@
      "ref_stage": 15
     }
    ],
-   "seconds": 1.8,
-   "run": "7a42d96f8352",
+   "seconds": 2.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -138971,8 +138952,8 @@
      "ref_stage": 60
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 1.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.005,
@@ -140779,8 +140760,8 @@
      "ref_stage": 13
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -142292,8 +142273,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -144135,10 +144116,10 @@
      }
     ]
    },
-   "seconds": 68.9,
+   "seconds": 87.6,
    "carried_from": 117,
    "carried_stage": 116,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -146478,8 +146459,8 @@
      "ref_stage": 13
     }
    ],
-   "seconds": 2.0,
-   "run": "7a42d96f8352",
+   "seconds": 2.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -148031,8 +148012,8 @@
      "ref_stage": 224
     }
    ],
-   "seconds": 3.9,
-   "run": "7a42d96f8352",
+   "seconds": 5.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -150196,8 +150177,8 @@
      "ref_stage": 323
     }
    ],
-   "seconds": 5.5,
-   "run": "7a42d96f8352",
+   "seconds": 5.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -152757,8 +152738,8 @@
      "ref_stage": 56
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -154509,10 +154490,10 @@
      "ref_stage": 55
     }
    ],
-   "seconds": 141.7,
+   "seconds": 173.1,
    "carried_from": 59,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -155966,10 +155947,10 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 89.3,
+   "seconds": 110.8,
    "carried_from": 52,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.999,
@@ -157437,10 +157418,10 @@
      }
     ]
    },
-   "seconds": 111.5,
+   "seconds": 146.4,
    "carried_from": 38,
    "carried_stage": 37,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -159037,10 +159018,10 @@
      }
     ]
    },
-   "seconds": 60.6,
+   "seconds": 87.0,
    "carried_from": 65,
    "carried_stage": 64,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -160209,10 +160190,10 @@
      "ref_stage": 62
     }
    ],
-   "seconds": 111.8,
+   "seconds": 143.0,
    "carried_from": 73,
    "carried_stage": 72,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -162031,10 +162012,10 @@
      "ref_stage": 54
     }
    ],
-   "seconds": 102.9,
+   "seconds": 123.6,
    "carried_from": 53,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.005,
@@ -163498,8 +163479,8 @@
      "ref_stage": 16
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -164622,10 +164603,10 @@
      "ref_stage": 39
     }
    ],
-   "seconds": 46.6,
+   "seconds": 53.3,
    "carried_from": 40,
    "carried_stage": 39,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -166037,8 +166018,8 @@
      "ref_stage": 51
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.089,
@@ -167453,10 +167434,10 @@
      "ref_stage": 129
     }
    ],
-   "seconds": 87.7,
+   "seconds": 111.1,
    "carried_from": 44,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -169196,10 +169177,10 @@
      "ref_stage": 42
     }
    ],
-   "seconds": 66.6,
+   "seconds": 86.2,
    "carried_from": 44,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -170262,10 +170243,10 @@
      "ref_stage": 42
     }
    ],
-   "seconds": 85.9,
+   "seconds": 100.2,
    "carried_from": 56,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.234,
@@ -171735,8 +171716,8 @@
      "ref_stage": 16
     }
    ],
-   "seconds": 0.7,
-   "run": "7a42d96f8352",
+   "seconds": 0.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.174,
@@ -172815,10 +172796,10 @@
      "ref_stage": 44
     }
    ],
-   "seconds": 145.9,
+   "seconds": 180.2,
    "carried_from": 83,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.07,
@@ -174354,10 +174335,10 @@
      "ref_stage": 52
     }
    ],
-   "seconds": 111.8,
+   "seconds": 141.6,
    "carried_from": 52,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.042,
@@ -175457,10 +175438,10 @@
      "ref_stage": 38
     }
    ],
-   "seconds": 72.4,
+   "seconds": 90.7,
    "carried_from": 52,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.117,
@@ -176560,10 +176541,10 @@
      "ref_stage": 38
     }
    ],
-   "seconds": 76.8,
+   "seconds": 89.5,
    "carried_from": 52,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.117,
@@ -178322,8 +178303,8 @@
      "ref_stage": 13
     }
    ],
-   "seconds": 1.4,
-   "run": "7a42d96f8352",
+   "seconds": 2.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -179800,8 +179781,8 @@
      "ref_stage": 32
     }
    ],
-   "seconds": 0.7,
-   "run": "7a42d96f8352",
+   "seconds": 0.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -180824,10 +180805,10 @@
      "ref_stage": 41
     }
    ],
-   "seconds": 66.8,
+   "seconds": 92.4,
    "carried_from": 41,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -182219,10 +182200,10 @@
      "ref_stage": 39
     }
    ],
-   "seconds": 62.0,
+   "seconds": 72.3,
    "carried_from": 47,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.042,
@@ -183614,8 +183595,8 @@
      "ref_stage": 34
     }
    ],
-   "seconds": 0.7,
-   "run": "7a42d96f8352",
+   "seconds": 0.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -184956,8 +184937,8 @@
      "ref_stage": 29
     }
    ],
-   "seconds": 39.4,
-   "run": "7a42d96f8352",
+   "seconds": 47.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -186636,8 +186617,8 @@
      "ref_stage": 17
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.017,
@@ -188160,8 +188141,8 @@
      "ref_stage": 46
     }
    ],
-   "seconds": 4.0,
-   "run": "7a42d96f8352",
+   "seconds": 4.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.169,
@@ -189595,8 +189576,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -191376,8 +191357,8 @@
      "ref_stage": 9
     }
    ],
-   "seconds": 1.6,
-   "run": "7a42d96f8352",
+   "seconds": 2.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -193172,8 +193153,8 @@
      "ref_stage": 49
     }
    ],
-   "seconds": 0.9,
-   "run": "7a42d96f8352",
+   "seconds": 1.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -194960,10 +194941,10 @@
      }
     ]
    },
-   "seconds": 21.2,
+   "seconds": 20.3,
    "carried_from": 42,
    "carried_stage": 41,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -196715,8 +196696,8 @@
      "ref_stage": 13
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.032,
@@ -198519,8 +198500,8 @@
      "ref_stage": 8
     }
    ],
-   "seconds": 1.8,
-   "run": "7a42d96f8352",
+   "seconds": 2.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -200312,8 +200293,8 @@
      "ref_stage": 20
     }
    ],
-   "seconds": 1.2,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -202147,7 +202128,7 @@
     }
    ],
    "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -203620,10 +203601,10 @@
      "ref_stage": 40
     }
    ],
-   "seconds": 72.6,
+   "seconds": 75.5,
    "carried_from": 44,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -203815,7 +203796,7 @@
     "peak-stage": "65"
    },
    "sub": {
-    "stage-count": "68",
+    "stage-count": "69",
     "peak-stage": "66"
    },
    "missing_control": [],
@@ -203871,7 +203852,7 @@
    ],
    "upto": {
     "sub_position": 57.76590608589879,
-    "sub_stages": 68
+    "sub_stages": 69
    },
    "views_stages": [
     {
@@ -205070,7 +205051,7 @@
       "shape_same": true,
       "floor_pct": 0.013836596354690442,
       "rising_pct": 0.10529462341253362,
-      "post_peak_pct": 125.22615861445607
+      "post_peak_pct": 125.17593291104541
      },
      {
       "chart": "moment_phi",
@@ -205094,14 +205075,14 @@
       "shape_same": true,
       "floor_pct": 0.0059400837671515945,
       "rising_pct": 0.13980364879094118,
-      "post_peak_pct": 90.17172367998253
+      "post_peak_pct": 90.17242395020601
      }
     ]
    },
-   "seconds": 234.3,
+   "seconds": 141.7,
    "carried_from": 68,
-   "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "carried_stage": 67,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -205373,7 +205354,11 @@
     ],
     [
      64.432,
-     303.823
+     303.876
+    ],
+    [
+     64.417,
+     303.776
     ]
    ]
   },
@@ -206630,10 +206615,10 @@
      }
     ]
    },
-   "seconds": 97.7,
+   "seconds": 97.3,
    "carried_from": 62,
    "carried_stage": 61,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -208143,10 +208128,10 @@
      }
     ]
    },
-   "seconds": 54.7,
+   "seconds": 61.8,
    "carried_from": 92,
    "carried_stage": 91,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -209719,10 +209704,10 @@
      "ref_stage": 73
     }
    ],
-   "seconds": 58.4,
+   "seconds": 64.9,
    "carried_from": 39,
    "carried_stage": 38,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.047,
@@ -211170,8 +211155,8 @@
      "ref_stage": 37
     }
    ],
-   "seconds": 5.6,
-   "run": "7a42d96f8352",
+   "seconds": 7.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.07,
@@ -212207,8 +212192,8 @@
      "ref_stage": 36
     }
    ],
-   "seconds": 7.5,
-   "run": "7a42d96f8352",
+   "seconds": 8.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.094,
@@ -213306,10 +213291,10 @@
      }
     ]
    },
-   "seconds": 103.5,
+   "seconds": 116.6,
    "carried_from": 65,
    "carried_stage": 64,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -214509,8 +214494,8 @@
      "ref_stage": 57
     }
    ],
-   "seconds": 25.4,
-   "run": "7a42d96f8352",
+   "seconds": 26.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -215990,8 +215975,8 @@
      "ref_stage": 37
     }
    ],
-   "seconds": 11.8,
-   "run": "7a42d96f8352",
+   "seconds": 11.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.07,
@@ -216155,7 +216140,7 @@
     "peak-stage": "28"
    },
    "sub": {
-    "stage-count": "41",
+    "stage-count": "44",
     "peak-stage": "28"
    },
    "missing_control": [],
@@ -217343,10 +217328,10 @@
      "ref_stage": 42
     }
    ],
-   "seconds": 105.2,
+   "seconds": 127.3,
    "carried_from": 37,
    "carried_stage": 36,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -217506,11 +217491,23 @@
     ],
     [
      4.717,
-     192.605
+     192.617
     ],
     [
-     4.719,
-     192.584
+     4.721,
+     192.572
+    ],
+    [
+     4.724,
+     192.72
+    ],
+    [
+     4.735,
+     192.758
+    ],
+    [
+     4.736,
+     192.786
     ]
    ]
   },
@@ -219035,8 +219032,8 @@
      "ref_stage": 30
     }
    ],
-   "seconds": 3.0,
-   "run": "7a42d96f8352",
+   "seconds": 4.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -220393,8 +220390,8 @@
      "ref_stage": 57
     }
    ],
-   "seconds": 4.8,
-   "run": "7a42d96f8352",
+   "seconds": 6.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.45,
@@ -222165,10 +222162,10 @@
      "ref_stage": 37
     }
    ],
-   "seconds": 60.1,
+   "seconds": 65.8,
    "carried_from": 38,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -223551,8 +223548,8 @@
      "ref_stage": 59
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -224999,10 +224996,10 @@
      "ref_stage": 38
     }
    ],
-   "seconds": 110.1,
+   "seconds": 114.5,
    "carried_from": 37,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -226393,8 +226390,8 @@
      "ref_stage": 59
     }
    ],
-   "seconds": 1.0,
-   "run": "7a42d96f8352",
+   "seconds": 1.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -227835,10 +227832,10 @@
      "ref_stage": 38
     }
    ],
-   "seconds": 60.3,
+   "seconds": 67.9,
    "carried_from": 43,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -229253,8 +229250,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -230704,10 +230701,10 @@
      "ref_stage": 30
     }
    ],
-   "seconds": 31.0,
+   "seconds": 34.1,
    "carried_from": 43,
    "carried_stage": 42,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -232111,8 +232108,8 @@
      "ref_stage": 64
     }
    ],
-   "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "seconds": 1.5,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -233576,10 +233573,10 @@
      "ref_stage": 39
     }
    ],
-   "seconds": 58.5,
+   "seconds": 55.7,
    "carried_from": 43,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -234970,8 +234967,8 @@
      "ref_stage": 59
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -236409,10 +236406,10 @@
      "ref_stage": 33
     }
    ],
-   "seconds": 96.0,
+   "seconds": 103.1,
    "carried_from": 33,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -237803,9 +237800,9 @@
      "ref_stage": 30
     }
    ],
-   "seconds": 65.8,
+   "seconds": 68.4,
    "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -239290,8 +239287,8 @@
      "ref_stage": 4
     }
    ],
-   "seconds": 1.1,
-   "run": "7a42d96f8352",
+   "seconds": 1.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -240734,9 +240731,9 @@
      "ref_stage": 52
     }
    ],
-   "seconds": 52.4,
+   "seconds": 56.5,
    "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -242208,8 +242205,8 @@
      "ref_stage": 16
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 1.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -242562,9 +242559,9 @@
       {
        "view": "shear_strain",
        "ref_max": 0.0417,
-       "max_diff": 8.558526553690156e-05,
+       "max_diff": 1.1574075031717257e-18,
        "floor": 0.00020000000020000002,
-       "max_diff_pct": 0.20524044493261767,
+       "max_diff_pct": 2.7755575615628914e-15,
        "lines": [
         5,
         5
@@ -242576,9 +242573,9 @@
       {
        "view": "shear_stress",
        "ref_max": 0.5546,
-       "max_diff": 9.984615222973687e-05,
+       "max_diff": 0.0,
        "floor": 0.00020000000020000002,
-       "max_diff_pct": 0.018003273030965897,
+       "max_diff_pct": 0.0,
        "lines": [
         3,
         3
@@ -242618,9 +242615,9 @@
       {
        "view": "principal_tensile_stress",
        "ref_max": 2.7628,
-       "max_diff": 1.0229804848156105e-05,
+       "max_diff": 4.311280547452819e-05,
        "floor": 0.00020000000020000002,
-       "max_diff_pct": 0.0003702694675023927,
+       "max_diff_pct": 0.0015604750787074051,
        "lines": [
         3,
         3
@@ -242660,9 +242657,9 @@
       {
        "view": "average_angle",
        "ref_max": 90.0,
-       "max_diff": 0.0009999951602750314,
+       "max_diff": 0.0,
        "floor": 0.002000000002,
-       "max_diff_pct": 0.0011111057336389237,
+       "max_diff_pct": 0.0,
        "lines": [
         1,
         1
@@ -242702,9 +242699,9 @@
       {
        "view": "diagonal_spacing",
        "ref_max": 280.632,
-       "max_diff": 0.0004763543805656762,
+       "max_diff": 0.0002542787416553036,
        "floor": 0.002000000002,
-       "max_diff_pct": 0.00016974342931870784,
+       "max_diff_pct": 9.060931813025727e-05,
        "lines": [
         1,
         1
@@ -242772,9 +242769,9 @@
       {
        "view": "stirrup_stress_at_crack",
        "ref_max": 400.0,
-       "max_diff": 0.0006697880950355178,
+       "max_diff": 0.00028066454654538476,
        "floor": 0.002000000002,
-       "max_diff_pct": 0.00016744702375887945,
+       "max_diff_pct": 7.016613663634619e-05,
        "lines": [
         1,
         1
@@ -243644,12 +243641,12 @@
      "ref_stage": 69
     }
    ],
-   "seconds": 21.3,
-   "run": "7a42d96f8352",
+   "seconds": 23.8,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
-     -0.0
+     0.0
     ],
     [
      0.022,
@@ -245099,10 +245096,10 @@
      "ref_stage": 51
     }
    ],
-   "seconds": 73.5,
+   "seconds": 88.0,
    "carried_from": 57,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -245420,7 +245417,7 @@
        "max_diff_pct": 0.0,
        "lines": [
         3,
-        1
+        3
        ]
       },
       {
@@ -245664,7 +245661,7 @@
      "max_diff_pct": 0.0,
      "lines": [
       3,
-      1
+      3
      ],
      "ref_stage": 1
     },
@@ -245874,7 +245871,7 @@
     }
    ],
    "seconds": 0.0,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -247086,10 +247083,10 @@
      "ref_stage": 54
     }
    ],
-   "seconds": 71.6,
+   "seconds": 76.9,
    "carried_from": 49,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -248225,7 +248222,7 @@
     }
    ],
    "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.0,
@@ -249456,8 +249453,8 @@
      "ref_stage": 67
     }
    ],
-   "seconds": 1.6,
-   "run": "7a42d96f8352",
+   "seconds": 1.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -250665,8 +250662,8 @@
      "ref_stage": 69
     }
    ],
-   "seconds": 1.7,
-   "run": "7a42d96f8352",
+   "seconds": 1.3,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -252215,10 +252212,10 @@
      }
     ]
    },
-   "seconds": 59.2,
+   "seconds": 63.1,
    "carried_from": 86,
    "carried_stage": 85,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -253813,8 +253810,8 @@
      "ref_stage": 14
     }
    ],
-   "seconds": 1.3,
-   "run": "7a42d96f8352",
+   "seconds": 2.2,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -255647,8 +255644,8 @@
      "ref_stage": 6
     }
    ],
-   "seconds": 2.6,
-   "run": "7a42d96f8352",
+   "seconds": 1.9,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -257437,10 +257434,10 @@
      "ref_stage": 17
     }
    ],
-   "seconds": 40.2,
+   "seconds": 36.2,
    "carried_from": 41,
    "carried_stage": 40,
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -258849,8 +258846,8 @@
      "ref_stage": 12
     }
    ],
-   "seconds": 2.3,
-   "run": "7a42d96f8352",
+   "seconds": 2.6,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -260340,8 +260337,8 @@
      "ref_stage": 12
     }
    ],
-   "seconds": 1.6,
-   "run": "7a42d96f8352",
+   "seconds": 2.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -261538,9 +261535,9 @@
      }
     ]
    },
-   "seconds": 51.9,
+   "seconds": 61.3,
    "ending": "where r2c's copy of Response-2000's stage control stops: it refuses a state whose web is crushing with the load still rising, and no smaller step is solved",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -261780,7 +261777,7 @@
     ],
     [
      23.877,
-     2187.548
+     2187.549
     ],
     [
      24.172,
@@ -261788,11 +261785,11 @@
     ],
     [
      24.219,
-     2192.995
+     2192.998
     ],
     [
      24.257,
-     2194.061
+     2194.062
     ],
     [
      24.287,
@@ -261800,7 +261797,7 @@
     ],
     [
      24.408,
-     2196.475
+     2196.476
     ],
     [
      25.352,
@@ -263085,8 +263082,8 @@
      "ref_stage": 66
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 2.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      0.012,
@@ -264914,8 +264911,8 @@
      "ref_stage": 19
     }
    ],
-   "seconds": 1.8,
-   "run": "7a42d96f8352",
+   "seconds": 2.4,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -266470,8 +266467,8 @@
      }
     ]
    },
-   "seconds": 27.5,
-   "run": "7a42d96f8352",
+   "seconds": 30.7,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -268016,8 +268013,8 @@
      "ref_stage": 10
     }
    ],
-   "seconds": 34.5,
-   "run": "7a42d96f8352",
+   "seconds": 37.0,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -270016,10 +270013,10 @@
      "ref_stage": 47
     }
    ],
-   "seconds": 97.4,
+   "seconds": 92.9,
    "carried_from": 52,
    "ending": "where r2c's copy of Response-2000's stage control stops: its solve fails, and r2c's own solve finds no state beyond either",
-   "run": "7a42d96f8352",
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.0,
@@ -271476,8 +271473,8 @@
      "ref_stage": 15
     }
    ],
-   "seconds": 1.5,
-   "run": "7a42d96f8352",
+   "seconds": 2.1,
+   "run": "85d2fd5f87f5",
    "sub_curve": [
     [
      -0.006,

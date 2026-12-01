@@ -76,6 +76,22 @@ def find_input(name: str, digest: str | None, folders) -> Path | None:
     return None
 
 
+def built_in_file(digest: str | None, folders) -> Path | None:
+    """Response's own Newbeam file for a case r2x captured from it, found by the hash the
+    capture records, so that r2c's record of the case is solved from a file and carries
+    `input-sha256` as r2x's does (the brief for 0.9.1, item 4). None where the file is not
+    under the folders: the case is then solved from r2c's built-in Newbeam, which is the
+    same section and gives the same record but for the header's two lines on the input."""
+    if not digest:
+        return None
+    for d in folders or []:
+        for p in sorted(Path(d).glob("*")):
+            if p.is_file() and p.suffix.lower() in (".rsp", ".r2t") and \
+                    hashlib.sha256(p.read_bytes()).hexdigest() == digest:
+                return p
+    return None
+
+
 def one(args):
     ref_path, inputs, out = args
     name = Path(ref_path).name[: -len(".r2x.txt")]
@@ -87,6 +103,8 @@ def one(args):
         path = find_input(src, ref.header.get("input-sha256"), inputs)
         if path is None:
             return name, {"skipped": f"input {src} not found"}
+    else:
+        path = built_in_file(ref.header.get("input-sha256"), inputs)
     t = time.time()
     try:
         res = run.solve(path, **opt)

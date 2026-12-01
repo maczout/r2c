@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 # Not published to PyPI; install from GitHub.
 name = "r2c"
-version = "0.9.0"
+version = "0.9.1"
 description = "Sectional response of reinforced concrete: a Python clone of Response-2000's analysis"
 readme = "README.md"
 license = "MIT"
@@ -23,6 +23,7 @@ r2c = "r2c.cli:main"
 packages = ["src/r2c"]
 
 [tool.pytest.ini_options]
+pythonpath = ["src"]      # the tests are of this tree, not of an r2c installed beside it
 markers = [
     "slow: shear cases that take a minute or more (run with -m slow)",
     "parked: cases not yet in the development set (run with -m parked)",

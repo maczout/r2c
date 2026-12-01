@@ -1959,6 +1959,11 @@ class Flexure:
             e0, phi = float(x[0]), float(x[1])
         n, m, v = an.forces(e0, phi)
         det = an.detail(e0, phi, 0.0)
+        # the shear stress longitudinal equilibrium asks for, which the first stage always
+        # has: none in a state without shear [O: the second line of Response's Shear
+        # Stress chart at stage 0, zero at every node, in every capture without an
+        # initial shear]
+        det.vcalc = np.zeros(len(det.z))
         # the control variable's value at the start: curvature, the strain at the centroid,
         # or, stepping in the shear strain, none yet
         c = {"phi": phi, "gam": 0.0}.get(self.mode, e0)
@@ -2191,7 +2196,14 @@ class Flexure:
         st0 = self.initial()
         self.accept(st0)
         if self.mode == "none":
-            self.accept(self.initial())
+            # an increment of 0,0,0: a second stage at the initial loads, which is the
+            # first one again and was never taken in as a stage of its own, so it has
+            # no envelope [O: at stage 1 of newbeam-zero Response's Shear Strain and
+            # Transverse Strain charts are the profile alone, and its Shear Stress chart
+            # keeps the second line]
+            again = self.initial()
+            again.plain = True
+            self.accept(again)
             return self.stages
         c0 = st0.control
         sgn = self.sign
