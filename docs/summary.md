@@ -48,15 +48,8 @@ The first set was scored once, at the end: every total as increment 11's. The se
 
 ## Needed from the owner
 
-1. **The version (item 6).** Nothing `docs/output.md` fixes changed: the new line at stage 0 brings a chart to
-   what the page already fixes (Response's lines); no new header key or section. Suggested: **0.9.1**, and tag
-   `v0.9.1` on the merge of this branch.
-2. **The fix for the initial shear is in the kernel, not in `export.py` as the brief expected** (one switch,
-   `Shear.initial_shear`; it moved one development record). Suggested: keep. Say so if you would rather have
-   0.9.0's first stage back and the gap left open on that case.
-3. **r2x has moved since 0.9.0** (its branch `0.9.1`): it has `health --quick`, which r2c has not, so the parity
-   check against it is no longer complete (one real difference). Suggested: add it to r2c when r2x 0.9.1 is
-   tagged, not before; r2 does not call it.
+1. **The tag.** Your answers of 2026-11-30 are recorded (the log): the version is 0.9.1; the initial-shear fix
+   stays in the kernel; no `health --quick` in r2c. Suggested: merge this branch and tag `v0.9.1` on the merge.
 
 ## Top known deviations
 
@@ -65,6 +58,7 @@ The first set was scored once, at the end: every total as increment 11's. The se
   comparison view exists and on a new held-out set.
 - **With shear, the views at a peak that does not settle** (most of priority 2).
 - **The transverse bond chart near the bottom of the stirrups**, about half of it a rule not found.
-- **At the initial load Response's Long. Average Bond chart has values and r2c's none** (new; `tools/firststage.py`).
+- **r2c does not solve a prestressed T-beam in kg-cm units that Response solves** ("no equilibrium under the
+  initial loads"; the same section in US units solves). Found by r2; deferred by you; not looked into.
 
 Full list: `docs/deviations.md`. Log: `docs/log/2026-11-29-16.md`. Results: https://maczout.github.io/r2c/branches/dev-k1/

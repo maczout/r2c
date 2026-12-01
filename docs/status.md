@@ -6,7 +6,8 @@ For the developer: what exists now and how to work on it. The owner reads
 **The work in hand is r2c 0.9.1, the version r2 pins: the owner's brief for it is
 `docs/briefs/0.9.1.md`** (stream K1). `docs/brief.md` stays the brief for r2c as a whole.
 Its six items are done and its convergence test is met (`docs/log/2026-11-29-16.md`);
-the owner tags 0.9.1 (`docs/summary.md`, "Needed from the owner").
+the owner has answered its questions (2026-11-30: the version is 0.9.1, the initial-shear
+fix stays, no `health --quick`) and tags 0.9.1.
 
 ## What exists
 
@@ -15,7 +16,8 @@ the owner tags 0.9.1 (`docs/summary.md`, "Needed from the owner").
   version line. An input with tension stiffening turned off is refused, as r2x fails on it. Parity with
   r2x is complete except accepted refusals: `docs/parity.md` (against r2x as it was when
   0.9.0 was tagged; r2x's branch `0.9.1` has since added `health --quick`, which r2c has
-  not, and `tools/parity.py` run against it says so: put to the owner, `docs/summary.md`).
+  not, and `tools/parity.py` run against it says so; the owner's decision, 2026-11-30: no
+  `health --quick` in r2c).
 - **The kernel** (`src/r2c`, numpy only): the MCFT node with the crack check, Response's
   layering, the solves without shear, shear by the longitudinal stiffness method with
   Response's stiffness rules and its load stage control. Each rule and its source:
@@ -83,7 +85,9 @@ terminal (`src/r2c/display.py`); `input-sha256` in every record solved from a fi
 development runs included (`tools/verify.py` solves the Newbeam cases from Response's own
 file); under a constant shear the first stage carries it (`Shear.initial_shear`). What
 changed for a reader of the record is in `docs/output.md`, "What changed in 0.9.1".
-Left as found and listed in `docs/deviations.md`: at the initial load Response's Long.
+Left as found and listed in `docs/deviations.md`: a prestressed T-beam in kg-cm units
+that r2c does not solve and Response does (r2's `quick-kgcm-tbeam`; deferred by the
+owner, not looked into); at the initial load Response's Long.
 Average Bond chart has values and r2c's none; a constant shear with an increment of
 0,0,0. `python tools/firststage.py ARCHIVE VERIFY_OUT` sets stage 0 of the two programs'
 whole records side by side, chart by chart.

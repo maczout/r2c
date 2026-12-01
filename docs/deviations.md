@@ -22,6 +22,12 @@ measured on the development results (`docs/verification-results.md`) unless mark
   Response itself stops; the parity check leaves them out of what it
   compares (`tools/parity.py`). A reader of r2x's records that looks sections up by
   name is not affected; one that takes every section for a chart is.
+- **A prestressed T-beam in kg-cm units is not solved** (r2's case `quick-kgcm-tbeam`:
+  a Quick Define T-beam with strands at a prestrain, in kg-cm units). Response solves
+  it; r2c ends with "no equilibrium under the initial loads" (exit status 1), on
+  Response's file and on r2's alike. The same section in US units is solved. Found by
+  r2 (its `docs/kernel-notes.md`, 2026-11-29). **Not looked into**: a known deviation of
+  0.9.1, deferred by the owner (2026-11-30).
 - **A constant shear with an increment of 0,0,0**: r2c's two stages are the state under
   the constant axial load and moment, without the shear. With a load that increases, the
   first stage carries a constant shear since 0.9.1, as Response's does; with none, r2c

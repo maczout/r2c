@@ -130,8 +130,8 @@ The record as this page describes it is what r2 builds on from 0.9.0 (owner,
   say which of the two a minor version is.
   A record brought to what "Fixed" already says (0.9.1's second line of the Shear Stress
   chart at stage 0: the page fixes a chart's lines as those of Response's export) is a
-  correction and a patch version, as a change of values is; so the developer reads the
-  rule, and the owner decides (`docs/summary.md`).
+  correction and a patch version, as a change of values is: the developer's reading,
+  and the owner's decision (2026-11-30: 0.9.1).
 - **1.0.0** is reached when r2 is implemented and the owner has signed off validation of
   the test set through it. It is not a statement about this page. At 1.0.0 the page as
   it then stands becomes the interface of r2c 1.x: from there a change to anything
