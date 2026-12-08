@@ -1,18 +1,8 @@
-# r2c 0.9.1: the page for the owner
+# r2c: the page for the owner
 
-For the owner, 2026-11-29, at the end of the work on your brief for 0.9.1 (`docs/briefs/0.9.1.md`, stream K1).
-**Its six items are done and its convergence test is met; 0.9.1 is ready for you to tag.** No kernel tuning;
-0.9.0's sign-off stands as it was.
-
-## The convergence test
-
-1. **The three gaps are closed**: `tools/carries.py` gives 182 of 182 on every line (`docs/output-check.md`).
-2. **Results unchanged except where intended** (182 development records, 0.9.0's beside 0.9.1's): all 182 have
-   the new second line at stage 0 and nothing else moved for it; beyond that 48 records moved: 1 for the initial
-   shear, 1 for the increment of 0,0,0, 46 (all with shear) for the layer order. Counted in the log.
-3. **No total fell**: no check of any development case changed side; every held-out total is as it was.
-4. **r2's calls work**: `r2c solve FILE [options] --stage all --views all --stdout`, `r2c --version`, the exit
-   statuses (tests, and by hand on a case with shear).
+For the owner, 2026-12-08. **r2c is r2's default kernel, pinned at `v0.9.1`, and is not developed further
+for now.** The limitations accepted at that version are kept as they are. Findings from r2 arrive in r2's
+`docs/kernel-notes.md`, for the kernel's own next work.
 
 ## Held-out totals
 
@@ -35,30 +25,28 @@ Cases inside target on every check of the priority. Both sets as scored once aft
 Cases: first set moment and axial 27 (0 not solved by r2c), shear 28 (0 not solved by r2c); second set moment and axial 10 (0 not solved by r2c), shear 12 (0 not solved by r2c). A case not solved counts as outside.
 <!-- finish:end -->
 
-The first set was scored once, at the end: every total as increment 11's. The second set was not scored.
+As scored for 0.9.1; nothing was scored since (no kernel change). Both sets are spent as held-out sets.
 
 ## What changed
 
-- **The record carries what r2x's does**: the second Shear Stress line at stage 0; the zero increment's second
-  stage; `input-sha256` on every record solved from a file. Progress lines on standard error for r2.
-- **Layer order no longer shows**: layers are read from the bottom up. Top down, tried first, broke Response's
-  mesh on the I-girder and Cm4; bottom up is the order Response's own mesh shows.
-- **Under an initial shear r2c's first stage had no shear at all.** It is now solved with it and gives Response's
-  stage 0 chart to the printed digit (one development case; no held-out case has an initial shear).
+- **Housekeeping only, 2026-12-08: no code, no result, no tag moved.** These two pages say where r2c stands.
+- **The plan and the page for 0.9.1 as they stood are in `docs/history.md`** (its second part).
 
 ## Needed from the owner
 
-1. **The tag.** Your answers of 2026-11-30 are recorded (the log): the version is 0.9.1; the initial-shear fix
-   stays in the kernel; no `health --quick` in r2c. Suggested: merge this branch and tag `v0.9.1` on the merge.
+Nothing.
 
 ## Top known deviations
+
+Accepted at 0.9.1 and kept as they are:
 
 - **With shear, r2c goes past Response's last stage and its mark is unreliable** (not signed off).
 - **Where Response refuses a crushing web, r2c mostly does not see it**: the next kernel job, after r2's
   comparison view exists and on a new held-out set.
-- **With shear, the views at a peak that does not settle** (most of priority 2).
+- **The flat peak: with shear, where a stage near a flat peak does not settle, the two programs keep
+  different states**, so the views there differ (most of priority 2); peak and rising branch agree.
 - **The transverse bond chart near the bottom of the stirrups**, about half of it a rule not found.
 - **r2c does not solve a prestressed T-beam in kg-cm units that Response solves** ("no equilibrium under the
   initial loads"; the same section in US units solves). Found by r2; deferred by you; not looked into.
 
-Full list: `docs/deviations.md`. Log: `docs/log/2026-11-29-16.md`. Results: https://maczout.github.io/r2c/branches/dev-k1/
+Full list: `docs/deviations.md`. Log: `docs/log/2026-12-08-17.md`. Results: https://maczout.github.io/r2c/

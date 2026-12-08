@@ -1,5 +1,8 @@
 # The earlier record, closed 2026-11-24
 
+*This file has two parts: the record before the owner's brief, closed 2026-11-24 (from
+here), and the record from the brief to 0.9.1, closed 2026-12-08 (at the end).*
+
 **This file is history.** It is the record of r2c's work before the owner's brief
 (`docs/brief.md`) took effect: the phases, the development and meta-development split, and
 the numbered decisions (C1, C2, …; D1 to D93). The work no longer runs this way and none of
@@ -1319,3 +1322,231 @@ H and I (views are now covered by D2).
   bond chart with prestrained stirrups) are assessed as they stand.
 - **Speed.** Not worked on. The longest case of the set is now More Detail with shear,
   97 s (measured, the run of record); the whole set was not timed in this step.
+
+---
+
+# The record from the brief to 0.9.1, closed 2026-12-08
+
+**This part is history too.** It is what the status page and the page for the owner said
+when work on r2c stopped at 0.9.1 (tag `v0.9.1`), moved here word for word on 2026-12-08
+when r2c became r2's default kernel and was set aside. The increments themselves are in
+`docs/log/` (2026-11-24-05 to 2026-11-29-16, and the housekeeping of 2026-12-08). Unlike
+the part above, the list of leads below ("If work on accuracy goes on") is where the
+kernel's next work would start; check each against the code before relying on it.
+Numbers are as measured then.
+
+## The page for the owner as it stood at 0.9.1 (2026-11-29, answers of 2026-11-30)
+
+For the owner, 2026-11-29, at the end of the work on your brief for 0.9.1 (`docs/briefs/0.9.1.md`, stream K1).
+**Its six items are done and its convergence test is met; 0.9.1 is ready for you to tag.** No kernel tuning;
+0.9.0's sign-off stands as it was.
+
+### The convergence test
+
+1. **The three gaps are closed**: `tools/carries.py` gives 182 of 182 on every line (`docs/output-check.md`).
+2. **Results unchanged except where intended** (182 development records, 0.9.0's beside 0.9.1's): all 182 have
+   the new second line at stage 0 and nothing else moved for it; beyond that 48 records moved: 1 for the initial
+   shear, 1 for the increment of 0,0,0, 46 (all with shear) for the layer order. Counted in the log.
+3. **No total fell**: no check of any development case changed side; every held-out total is as it was.
+4. **r2's calls work**: `r2c solve FILE [options] --stage all --views all --stdout`, `r2c --version`, the exit
+   statuses (tests, and by hand on a case with shear).
+
+### What changed, and what was needed from the owner
+
+The first set was scored once, at the end: every total as increment 11's. The second set was not scored.
+
+**What changed**
+
+- **The record carries what r2x's does**: the second Shear Stress line at stage 0; the zero increment's second
+  stage; `input-sha256` on every record solved from a file. Progress lines on standard error for r2.
+- **Layer order no longer shows**: layers are read from the bottom up. Top down, tried first, broke Response's
+  mesh on the I-girder and Cm4; bottom up is the order Response's own mesh shows.
+- **Under an initial shear r2c's first stage had no shear at all.** It is now solved with it and gives Response's
+  stage 0 chart to the printed digit (one development case; no held-out case has an initial shear).
+
+**Needed from the owner**
+
+1. **The tag.** Your answers of 2026-11-30 are recorded (the log): the version is 0.9.1; the initial-shear fix
+   stays in the kernel; no `health --quick` in r2c. Suggested: merge this branch and tag `v0.9.1` on the merge.
+
+## The status page's plan as it stood at 0.9.1
+
+**The work in hand is r2c 0.9.1, the version r2 pins: the owner's brief for it is
+`docs/briefs/0.9.1.md`** (stream K1). `docs/brief.md` stays the brief for r2c as a whole.
+Its six items are done and its convergence test is met (`docs/log/2026-11-29-16.md`);
+the owner has answered its questions (2026-11-30: the version is 0.9.1, the initial-shear
+fix stays, no `health --quick`) and tags 0.9.1.
+
+### Next (as it stood)
+
+**Version 0.9.0 is handed over to r2** (tag `v0.9.0`; owner, 2026-11-27). Signed off:
+without shear, as a stand-in for Response; with shear, the control curves up to
+Response's peak. Not signed off: strength with shear past Response's last stage. Priority
+1 with shear is held to the uncut reading and is not met (`docs/brief.md`).
+
+**1.0.0 (owner, 2026-11-27)** is reached when r2 is implemented and the owner has signed
+off validation of the test set through it. Until then versions are 0.x: a change to
+anything `docs/output.md` fixes raises the minor version, as an addition does.
+
+**0.9.1 (the owner's brief `docs/briefs/0.9.1.md`, 2026-11-29) closes what r2 found
+missing or wrong**, with no kernel tuning: the three gaps in what the record carries
+beside r2x's (`python tools/carries.py ARCHIVE VERIFY_OUT` gives 182 of 182 on every
+line, `docs/output-check.md`); the longitudinal layers read from the bottom up whatever
+their order in the file (`inputs._layer_order`; the base layers of the mesh walk them in
+order, and bottom up gives Response's mesh); progress lines on standard error away from a
+terminal (`src/r2c/display.py`); `input-sha256` in every record solved from a file, the
+development runs included (`tools/verify.py` solves the Newbeam cases from Response's own
+file); under a constant shear the first stage carries it (`Shear.initial_shear`). What
+changed for a reader of the record is in `docs/output.md`, "What changed in 0.9.1".
+Left as found and listed in `docs/deviations.md`: a prestressed T-beam in kg-cm units
+that r2c does not solve and Response does (r2's `quick-kgcm-tbeam`; deferred by the
+owner, not looked into); at the initial load Response's Long.
+Average Bond chart has values and r2c's none; a constant shear with an increment of
+0,0,0. `python tools/firststage.py ARCHIVE VERIFY_OUT` sets stage 0 of the two programs'
+whole records side by side, chart by chart.
+
+**After that (owner, 2026-11-27): the crushing-web refusal rule**, written and off
+(`Shear.code_by_layers`; "Which nodes are uniaxial" below is where to start). It is the
+first kernel work, **after r2's comparison view exists**, and not before; and it needs **a
+new held-out set first** (`tools/heldout.py build` with a new recipe). Both present sets
+were opened case by case at the finish (`docs/assessment.md`), so neither is held out
+any longer, and their cases must not be tuned against as if they were unseen. Until
+then: no kernel work. What r2 reads is `docs/output.md`.
+
+Standing (both sets scored once after the change of increment 10; the first set once more at the end of increment 11, the same): without shear 27
+of 27 and 10 of 10 on each priority. With shear, priority 1 with no case cut 22 of 28
+and 11 of 12, cut 26 of 28 and 12 of 12; priorities 2 and 3 at 16 and 25 of 28, 7 and
+12 of 12; priority 4 at 18 of 27 and 8 of 12 cut. The cut totals fell from the finish
+because the measure cuts fewer cases (a trace of Response must show the give-up); the
+records of increment 8 under today's measure give the same totals.
+
+**What the mark does and does not show** (`python tools/marks.py REFS
+SUBS`; `docs/deviations.md`): the record marks the stage where r2c's *copy* of
+Response's stage control gives up. On the cases where r2c goes past Response's last
+stage (25 development, 15 held-out) that is Response's last stage on 5 and 5, another
+stage on 9 and 5, and there is no mark on 11 and 5; and of the 6 development cases where
+a trace shows Response refusing a crushing web, r2c ends where Response does on 1,
+ends on a crushing web some stages after Response on 2, and goes on on 3; it also ends
+on a crushing web on 5 cases where the trace shows something else. On the held-out sets 2 records end that way, and on 2 of
+the 3 cases with such a trace r2c goes past. Where to start:
+
+- **Which nodes are uniaxial** (`docs/kernel.md`, "The state code, layer by layer";
+  `Shear.code_by_layers`, written, off). **This is the next kernel job.** The binary's scan for web crushing goes layer
+  by layer and a crushing node that carries no shear ends the flexural zone. With
+  r2c's uniaxial nodes (`Detail.lone`) counted as carrying none, Newbeam at M/V = 4 m
+  and Newbeam with two-leg stirrups at 200 mm at M/V = 3 m end exactly where Response
+  refuses them, and six other cases end 6 to 16 stages early. Read what `004a7b60`
+  stores as a node's shear stress and the whole test at the head of `004a8b20`, and
+  hold `Detail.lone` to the Stirrup Stress chart of a section with prestrained
+  stirrups.
+- **Where r2c's copy does not fail where Response's solve gave up**: item 1 below.
+
+How Response ended each traced case: `python tools/traceend.py read REFS TRACE_DIRS
+--list` (the development set's endings are in `tests/oracle/trace-ends.json`, which the
+measure reads; a held-out set's are in its archive, `trace-ends.json`, given to the
+scorer's runs by `R2C_TRACE_ENDS`). A new development case with shear whose Response
+capture ends at 0.8 of its peak or more needs a trace before it can be cut:
+`python tools/traceend.py make tests/oracle OUT --inputs FOLDERS --response-dir DIR
+--have TRACE_DIRS`, then `read ... --write tests/oracle/trace-ends.json`.
+
+What the opened sets show (`python tools/sources.py` on the scorer's runs, outside the
+repository): of 37 view checks outside target at assessed stages with shear, 28 are
+inside when r2c is put into Response's own state (the path, not a rule), 7 are not
+(five of them the Transverse Average Bond chart at the peak, on the Liping sample under
+axial compression, Newbeam with heavy closed stirrups, Newbeam with stirrups at 200 mm,
+the column under compression at M/V = 1.5 m and Newbeam under a moment then shear; the
+T-beam's steel stress at a crack with material factors, item 8 below; the I-girder's
+principal tensile stress at M/V = 4 m), and 2 need the driver.
+
+Tools of the finish: `python tools/opened.py ARCHIVE --set heldout|finish --out FILE`
+(a held-out set case by case, into a file outside the repository), `python
+tools/gaveup.py REFS SUBS [--traces DIR]` (each condition of the rule that tells where
+Response's solve gave up, on the records), `python tools/uncut.py REFS SUBS` (the
+totals with no case cut), `python tools/marks.py REFS SUBS` (whether r2c's record marks
+Response's last stage where it goes past it), `python tools/carries.py ARCHIVE
+VERIFY_OUT` (whether r2c's whole record carries what r2x's whole capture does, chart by
+chart and stage by stage), `python tools/firststage.py ARCHIVE VERIFY_OUT` (the values
+of every chart at stage 0, the one stage that is the same state in both records), `python tools/same.py BEFORE AFTER --what` (where two runs'
+records differ, by header key and section). Rules written and off: `docs/kernel.md`,
+"Rules written and off: what was decided for each".
+
+If work on accuracy goes on, in this order:
+
+1. **Stages that do not settle, at a limit.** Newbeam at M/V = 0.5 m left priority 1
+   on the development set with the node solve: 35 tries agree with Response's to the
+   digits printed; at the 36th stage Response's profile error after 16 passes is 4.39 %
+   (refused: the limit is 3 %) and r2c's 2.75 % (kept). Newbeam in US units at
+   M/V = 1 ft: 32 tries agree; with `Shear.stale_marks=1` the first try in the shear
+   strain fails at once as Response's does, and the next step turns on the gap between
+   the last two stages against the base step (0.7 % apart in Response). On Newbeam
+   under shear alone every try up to the peak is Response's; at the third step of the
+   try after the stage kept unsettled r2c's unbalanced force is 2.6 % off, where
+   Response's depth range with stiffness moves as the top fibre cracks in flexure:
+   read the range of `00440ea0` at that state. Response's logs with every step's
+   stiffness are beside the increment's runs, outside the repository.
+2. **What the node solve leaves out** (`docs/kernel.md`, "The transverse solve of a
+   node"): the uniaxial routine for a node with next to no shear strain is applied after
+   the solve, not in place of it; the transverse clamping term of the step; a hoop's
+   strain factor in the stirrups' secant. After the stirrups yield the secant steps
+   jump about (the T-beam at M/V = 4 m): at the second step of its failing try r2c's
+   unbalanced loads are not yet Response's.
+3. **Read and not written** [B `004a80e0`]: Response multiplies the stirrups' average
+   stress by the wide-spacing factor; r2c applies it to the reserve at a crack only. It
+   matters only where the stirrups' spacing is more than the depth.
+4. **Speed with shear** (reported, not a target; no compiled routines). With the node
+   solve the solves kept by node are not used and a case takes about twice what it did.
+   Exact and not done: keeping a node's solve by its inputs and its start (a kept node
+   is solved again when it is asked for from another start); the nodes solved ahead
+   (`warm`) would need the starts the splitting will give. `python tools/r2xtimes.py
+   compare RUN --list` names the cases over; `python tools/proftime.py NAME` profiles
+   one. **Do not edit `src/` while a verify run is going**: `shear.py` is imported by
+   each worker when its first case starts, not when the run starts.
+5. **The sliver of a depth range** (`Shear.sliver`, written, off): four development
+   cases leave priority 1 with it. The origin of heights in `00440ea0`'s last block is
+   inferred; read it, and what the step routine does on that range.
+6. **The cracking views with shear outside on the development set** are the state, not
+   a rule: in Response's state r2c's views are within 1 % (`tools/sources.py`); on two
+   (Newbeam with two-leg stirrups at 200 mm and the T-beam, at 2 and 4 m) r2c has no
+   stage at Response's last one, through the override.
+7. **Steps in width, with shear: what is left after the stirrup ratio on the thin layer**
+   (`docs/kernel.md`, "The stirrups' ratio on the thin layer across a step"; found by
+   setting the two programs' shear strain side by side down the flange, node by node and
+   stage by stage, on igirder-m3v and tbeam-m4v: the flange agreed to a thousandth and
+   the two nodes of the thin layer did not). Not checked: a step where the stirrups end;
+   whether the binary takes the narrower width or the web's (the two are one on every
+   development section); the routine itself was not read (look at what `004a80e0` sums
+   over for a node on a layer whose top and bottom widths differ). `python
+   tools/sources.py` still lists 12 Transverse Average Bond checks as "not the state":
+   its reading of Response's state from the charts may be too coarse at the thin layer;
+   look at that before taking them for a rule.
+8. **Steel stress at a crack on the T-beam with CSA factors at M/V = 2 m** (the peak):
+   Response gives its yielded bottom bars no value, r2c their average stress
+   (`docs/kernel.md`, "Which bars show a stress at a crack": the routine leaves by
+   `004440d0`, so the concrete's moment is over 1.001 times the capacity moment plus
+   2 N m there and not in r2c). Put r2c into Response's state (`tools/diagnose.py`) and
+   print the two moments.
+9. **With shear: how many steps a solve takes before it stops.** `python tools/rtrace.py
+   RECORD --steps --matrix`, then `python tools/stiff.py LOG RECORD`. The 1 % in the
+   coupling terms of the stiffness is found (`docs/kernel.md`, "The concrete's stiffness"); what is left on the first
+   stages with both rules on is a millionth at the very first step.
+10. **Which cases to work on with shear**: `python tools/noise.py score OUT --list` names
+   the development cases where Response does not hold to itself; `python
+   tools/byprio.py RUN_A RUN_B` the cases a change moved, by priority.
+11. **Without shear**, outside priority 2 on the development set: the Cm4 sample under
+   axial compression (its ending: a second event between the stage kept after the fall
+   and the stage set aside, `docs/kernel.md`, "Two more of those traces in full"), and the
+   Transverse Average Bond chart at the last stage of Newbeam with shrinkage under
+   moment, where Response's own values scatter (`docs/deviations.md`). Not written in the rupture rule: the change
+   of control variable and the half step further on (both in `Shear.run`).
+12. **Still to differ without shear in where the stages are** (`python tools/stagesat.py
+   VERIFY_OUT --list`): three small first steps where the section is cracked from the
+   start (the I-girder under axial tension); what More Detail at its most puts in at the
+   start; the column under 600 kN of tension around first cracking; the I-girder under
+   500 kN of compression at its 56th stage.
+13. **The rules with shear that the state does not explain** (`python tools/sources.py`):
+   the stirrups' stress at a crack at nodes that have only just cracked; shear on the
+   crack with Tamai tension stiffening; the Transverse Bond chart where a half layer's
+   top node has next to no shear strain.
+14. **Not yet checked on parity:** the two programs run end to end on the same input.
+15. **Newbeam under an axial tension of 300 kN** has no state under its initial load in
+   r2c ("no equilibrium under the initial loads"). What Response does was not looked at.
