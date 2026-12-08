@@ -47,6 +47,6 @@ Accepted at 0.9.1 and kept as they are:
   different states**, so the views there differ (most of priority 2); peak and rising branch agree.
 - **The transverse bond chart near the bottom of the stirrups**, about half of it a rule not found.
 - **r2c does not solve a prestressed T-beam in kg-cm units that Response solves** ("no equilibrium under the
-  initial loads"; the same section in US units solves). Found by r2; deferred by you; not looked into.
+  initial loads"; the same section in US units solves). Found by r2; deferred by the owner; not looked into.
 
 Full list: `docs/deviations.md`. Log: `docs/log/2026-12-08-17.md`. Results: https://maczout.github.io/r2c/
